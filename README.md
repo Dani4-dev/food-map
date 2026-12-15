@@ -1,5 +1,7 @@
 # FoodMap — World Food Atlas / 世界の料理アトラス
 
+[Open the project on GitHub Pages](https://dani4-dev.github.io/food-map/)
+
 An interactive culinary atlas built with React, TypeScript, Vite, and Leaflet.
 The website reads the bilingual dish records maintained by the Python/Tkinter desktop editor.
 
