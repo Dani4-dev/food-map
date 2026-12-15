@@ -1,0 +1,27 @@
+{
+  "id": "1a4c7e92-6b35-4d81-9f20-3c8a5e7b1046",
+  "createdAt": "2026-10-22T00:50:00Z",
+  "name": {
+    "en": "Argentine Empanadas",
+    "ja": "アルゼンチン風エンパナーダ"
+  },
+  "origin": {
+    "country": "ARG"
+  },
+  "updatedAt": "2026-10-22T02:14:42.734830+00:00",
+  "description": {
+    "en": "A popular Argentine pastry filled with seasoned meat, onions, and other ingredients. Empanadas can be baked or fried and are enjoyed as a snack, appetizer, or meal.",
+    "ja": "味付けした肉やタマネギなどを生地で包んだ、アルゼンチンで人気のペストリーです。焼いたり揚げたりして、軽食や前菜、食事として楽しみます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Pastry dough, ground beef, onions, hard-boiled eggs, olives, paprika, cumin, salt, black pepper, and oil.",
+      "ja": "ペストリー生地、牛ひき肉、タマネギ、ゆで卵、オリーブ、パプリカ、クミン、塩、黒コショウ、油。"
+    },
+    "preparation": {
+      "en": "Cook the ground beef and chopped onions with spices until browned. Mix in chopped hard-boiled eggs and olives. Place the filling on pastry rounds, fold them in half, and seal the edges. Bake in a hot oven until golden, or fry until crisp.",
+      "ja": "牛ひき肉と刻んだタマネギをスパイスとともに炒め、火が通ったら刻んだゆで卵とオリーブを混ぜます。丸い生地に具をのせ、半分に折って端を閉じます。熱したオーブンできつね色になるまで焼くか、カリッとするまで揚げます。"
+    }
+  },
+  "image": "Pictures/Argentine Empanadas.jpg"
+}

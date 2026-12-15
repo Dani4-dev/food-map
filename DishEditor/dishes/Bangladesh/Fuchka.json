@@ -1,0 +1,27 @@
+{
+  "id": "bd-fuchka-004",
+  "createdAt": "2026-10-22T00:00:00Z",
+  "name": {
+    "en": "Fuchka",
+    "ja": "フチュカ"
+  },
+  "origin": {
+    "country": "BGD"
+  },
+  "updatedAt": "2026-10-29T01:10:44.499137+00:00",
+  "description": {
+    "en": "A popular Bangladeshi street food made of crisp hollow shells filled with spiced potato and served with tangy tamarind water.",
+    "ja": "スパイス入りのジャガイモを詰めた、カリカリの揚げ生地を酸味のあるタマリンド水と一緒に食べる人気の屋台料理です。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Crisp puri shells, potatoes, chickpeas, onions, green chili, tamarind, and spices.",
+      "ja": "揚げたプーリの生地、ジャガイモ、ひよこ豆、玉ねぎ、青唐辛子、タマリンド、スパイス。"
+    },
+    "preparation": {
+      "en": "Prepare a spiced potato and chickpea filling. Fill the crisp shells and serve with a tangy tamarind water.",
+      "ja": "スパイスで味付けしたジャガイモとひよこ豆の具を作ります。揚げた生地に詰め、酸味のあるタマリンド水を添えて食べます。"
+    }
+  },
+  "image": "Pictures/Fuchka.jpg"
+}

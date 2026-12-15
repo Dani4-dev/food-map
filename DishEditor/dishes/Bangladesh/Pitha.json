@@ -1,0 +1,27 @@
+{
+  "id": "bd-pitha-005",
+  "createdAt": "2026-10-22T00:00:00Z",
+  "name": {
+    "en": "Bangladeshi Pitha",
+    "ja": "バングラデシュのピタ"
+  },
+  "origin": {
+    "country": "BGD"
+  },
+  "updatedAt": "2026-10-29T01:09:38.322187+00:00",
+  "description": {
+    "en": "Traditional rice cakes made in many varieties, often prepared during winter and festivals.",
+    "ja": "さまざまな種類がある伝統的な米粉のお菓子。冬やお祭りの時期によく作られます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Rice flour, coconut, jaggery, milk, and water, depending on the variety.",
+      "ja": "種類によって、米粉、ココナッツ、ジャガリー、牛乳、水などを使います。"
+    },
+    "preparation": {
+      "en": "Mix rice flour with the selected ingredients, then steam, bake, or pan-cook the mixture according to the pitha variety.",
+      "ja": "米粉を選んだ材料と混ぜ、ピタの種類に合わせて蒸す、焼く、またはフライパンで調理します。"
+    }
+  },
+  "image": "Pictures/Bangladeshi Pitha.jpg"
+}

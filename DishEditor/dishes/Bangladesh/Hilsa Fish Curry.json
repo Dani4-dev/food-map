@@ -1,0 +1,27 @@
+{
+  "id": "bd-hilsa-curry-003",
+  "createdAt": "2026-10-22T00:00:00Z",
+  "name": {
+    "en": "Hilsa Fish Curry",
+    "ja": "ヒルサの魚カレー"
+  },
+  "origin": {
+    "country": "BGD"
+  },
+  "updatedAt": "2026-10-29T01:11:01.556788+00:00",
+  "description": {
+    "en": "A beloved Bangladeshi fish curry prepared with hilsa, a fish celebrated in the country's food culture.",
+    "ja": "バングラデシュの食文化で大切にされている魚、ヒルサを使った人気の魚カレーです。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Hilsa fish, mustard oil, turmeric, chili, mustard paste, and salt.",
+      "ja": "ヒルサ、マスタードオイル、ターメリック、唐辛子、マスタードペースト、塩。"
+    },
+    "preparation": {
+      "en": "Season the fish with turmeric and salt. Lightly fry it, then simmer in a mustard-based sauce until cooked through.",
+      "ja": "魚にターメリックと塩をまぶします。軽く揚げ焼きにしてから、マスタードソースで火が通るまで煮ます。"
+    }
+  },
+  "image": "Pictures/Hilsa Fish Curry.jpg"
+}

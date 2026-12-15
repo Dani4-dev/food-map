@@ -1,0 +1,27 @@
+{
+  "id": "bd-bhuna-khichuri-002",
+  "createdAt": "2026-10-22T00:00:00Z",
+  "name": {
+    "en": "Bhuna Khichuri",
+    "ja": "ブナ・キチュリ"
+  },
+  "origin": {
+    "country": "BGD"
+  },
+  "updatedAt": "2026-10-29T01:10:28.439585+00:00",
+  "description": {
+    "en": "A comforting Bangladeshi dish of rice and lentils cooked with spices, often served on rainy days.",
+    "ja": "米とレンズ豆をスパイスと一緒に炊いた、バングラデシュの家庭料理。雨の日によく食べられます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Rice, mung lentils, onions, ginger, garlic, turmeric, cumin, and oil or ghee.",
+      "ja": "米、緑豆、玉ねぎ、しょうが、にんにく、ターメリック、クミン、油またはギー。"
+    },
+    "preparation": {
+      "en": "Roast the lentils and rice, sauté them with onions and spices, then add water and simmer until soft and richly flavored.",
+      "ja": "レンズ豆と米を炒り、玉ねぎとスパイスと一緒に炒めます。水を加えて、柔らかく香り豊かになるまで煮込みます。"
+    }
+  },
+  "image": "Pictures/Bhuna Khichuri.jpg"
+}

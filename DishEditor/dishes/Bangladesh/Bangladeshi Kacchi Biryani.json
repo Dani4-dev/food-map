@@ -1,0 +1,27 @@
+{
+  "id": "bd-kacchi-biryani-001",
+  "createdAt": "2026-10-22T00:00:00Z",
+  "name": {
+    "en": "Bangladeshi Kacchi Biryani",
+    "ja": "バングラデシュ風カッチ・ビリヤニ"
+  },
+  "origin": {
+    "country": "BGD"
+  },
+  "updatedAt": "2026-10-29T01:08:55.170065+00:00",
+  "description": {
+    "en": "A traditional biryani made with marinated mutton, fragrant rice, and aromatic spices, commonly enjoyed at celebrations.",
+    "ja": "マリネした羊肉、香り豊かな米、スパイスを使った伝統的なビリヤニ。お祝いの席でよく食べられます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Mutton, basmati rice, yogurt, onions, ginger, garlic, ghee, and biryani spices.",
+      "ja": "羊肉、バスマティ米、ヨーグルト、玉ねぎ、しょうが、にんにく、ギー、ビリヤニ用スパイス。"
+    },
+    "preparation": {
+      "en": "Marinate the mutton with yogurt and spices. Layer it with partially cooked rice, then cook slowly until the meat is tender and the rice is fragrant.",
+      "ja": "羊肉をヨーグルトとスパイスでマリネします。半分ほど炊いた米と重ね、肉が柔らかくなり、米に香りが移るまでじっくり加熱します。"
+    }
+  },
+  "image": "Pictures/Bangladeshi Kacchi Biryani.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "2b5d8f13-7c46-4e92-a031-4d9b6f2c8057",
+  "createdAt": "2026-10-22T00:50:00Z",
+  "name": {
+    "en": "Argentine Asado",
+    "ja": "アルゼンチン風アサード"
+  },
+  "origin": {
+    "country": "ARG"
+  },
+  "updatedAt": "2026-10-22T02:14:07.085196+00:00",
+  "description": {
+    "en": "A traditional Argentine barbecue featuring beef and other meats slowly grilled over charcoal or wood. It is a social meal often shared with family and friends.",
+    "ja": "炭や薪の火で牛肉などの肉をじっくり焼く、アルゼンチンの伝統的なバーベキュー料理です。家族や友人と一緒に楽しむ食事として親しまれています。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Beef ribs or other cuts of beef, coarse salt, charcoal or hardwood, and chimichurri sauce made with parsley, garlic, vinegar, olive oil, and chili flakes.",
+      "ja": "牛カルビまたはその他の牛肉、粗塩、炭または薪、パセリ、ニンニク、酢、オリーブオイル、唐辛子で作るチミチュリソース。"
+    },
+    "preparation": {
+      "en": "Season the beef generously with salt. Prepare a charcoal or wood fire and let it develop steady heat. Grill the meat slowly, turning as needed, until cooked to the desired doneness. Serve with chimichurri sauce and grilled vegetables.",
+      "ja": "牛肉に粗塩をたっぷり振ります。炭または薪に火をつけ、安定した熱になるまで待ちます。肉をじっくり焼き、必要に応じて裏返しながら好みの焼き加減に仕上げます。チミチュリソースや焼き野菜を添えて提供します。"
+    }
+  },
+  "image": "Pictures/Argentine Asado.jpg"
+}

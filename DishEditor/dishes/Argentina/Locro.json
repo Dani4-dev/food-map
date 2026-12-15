@@ -1,0 +1,28 @@
+{
+  "id": "3c6e9a24-8d57-4f03-b142-5e0c7a3d9168",
+  "createdAt": "2026-10-22T00:50:00Z",
+  "name": {
+    "en": "Argentine Locro",
+    "ja": "アルゼンチン風ロクロ"
+  },
+  "origin": {
+    "country": "ARG",
+    "region": "Northwestern Argentina"
+  },
+  "updatedAt": "2026-10-22T02:14:57.103955+00:00",
+  "description": {
+    "en": "A hearty traditional stew made with corn, beans, squash, and meat. Locro is especially popular during Argentine national celebrations and in colder weather.",
+    "ja": "トウモロコシ、豆、カボチャ、肉などを煮込んだ、ボリュームのある伝統的なシチューです。アルゼンチンの祝日や寒い季節によく食べられます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Dried white corn or hominy, white beans, pumpkin or squash, beef, pork, chorizo, onions, paprika, cumin, salt, and pepper.",
+      "ja": "乾燥した白トウモロコシまたはホミニー、白インゲン豆、カボチャ、牛肉、豚肉、チョリソ、タマネギ、パプリカ、クミン、塩、コショウ。"
+    },
+    "preparation": {
+      "en": "Soak the corn and beans overnight. Cook the meat and onions in a large pot, then add the drained corn, beans, squash, spices, and water or stock. Simmer slowly for several hours, stirring occasionally, until the ingredients soften and the stew becomes thick and creamy.",
+      "ja": "トウモロコシと豆を一晩水に浸します。大きな鍋で肉とタマネギを炒め、水を切ったトウモロコシ、豆、カボチャ、スパイス、水またはブイヨンを加えます。数時間弱火で煮込み、時々混ぜながら具材が柔らかくなり、濃厚なシチューになるまで調理します。"
+    }
+  },
+  "image": "Pictures/Argentine Locro.jpg"
+}

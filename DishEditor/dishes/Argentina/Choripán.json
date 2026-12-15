@@ -1,0 +1,27 @@
+{
+  "id": "4d7f0b35-9e68-4a14-c253-6f1d8b4e0279",
+  "createdAt": "2026-10-22T00:50:00Z",
+  "name": {
+    "en": "Argentine Choripán",
+    "ja": "アルゼンチン風チョリパン"
+  },
+  "origin": {
+    "country": "ARG"
+  },
+  "updatedAt": "2026-10-22T02:14:26.736439+00:00",
+  "description": {
+    "en": "A popular Argentine street food made with grilled chorizo sausage served in crusty bread, usually topped with chimichurri or other sauces.",
+    "ja": "焼いたチョリソソーセージを香ばしいパンに挟んだ、アルゼンチンで人気のストリートフードです。チミチュリソースなどをかけて食べます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Argentine chorizo sausage, crusty bread rolls, parsley, garlic, olive oil, red wine vinegar, chili flakes, salt, and pepper.",
+      "ja": "アルゼンチン風チョリソソーセージ、皮がカリッとしたパン、パセリ、ニンニク、オリーブオイル、赤ワイン酢、唐辛子、塩、コショウ。"
+    },
+    "preparation": {
+      "en": "Grill the chorizo sausages over medium heat until browned and cooked through. Mix chopped parsley, garlic, olive oil, vinegar, chili flakes, salt, and pepper to make chimichurri. Split the bread rolls, place the grilled sausage inside, and top with the sauce.",
+      "ja": "チョリソソーセージを中火のグリルで焼き色がつき、中まで火が通るまで焼きます。刻んだパセリ、ニンニク、オリーブオイル、酢、唐辛子、塩、コショウを混ぜてチミチュリソースを作ります。パンに切れ目を入れてソーセージを挟み、ソースをかけます。"
+    }
+  },
+  "image": "Pictures/Argentine Choripán.jpg"
+}

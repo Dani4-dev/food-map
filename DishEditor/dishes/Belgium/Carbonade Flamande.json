@@ -1,0 +1,28 @@
+{
+  "id": "b1e2c3d4-5678-4abc-9def-223456789003",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Carbonade Flamande",
+    "ja": "カルボナード・フラマンド"
+  },
+  "origin": {
+    "country": "BEL",
+    "region": "Flanders"
+  },
+  "updatedAt": "2026-11-05T02:44:25.332333+00:00",
+  "description": {
+    "en": "Carbonade Flamande is a traditional Flemish beef stew slowly cooked with Belgian beer, onions, mustard, and herbs. It has a rich, slightly sweet and savory sauce.",
+    "ja": "カルボナード・フラマンドは、牛肉をベルギービール、玉ねぎ、マスタード、ハーブと一緒にじっくり煮込むフランドル地方の伝統料理です。コクがあり、少し甘みのある味わいが特徴です。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Beef chuck, onions, Belgian dark beer, bread, mustard, butter, brown sugar or vinegar, thyme, bay leaves, salt, and black pepper.",
+      "ja": "牛肩肉、玉ねぎ、ベルギーの濃色ビール、パン、マスタード、バター、ブラウンシュガーまたは酢、タイム、ローリエ、塩、黒こしょう。"
+    },
+    "preparation": {
+      "en": "Cut the beef into pieces and brown them in butter. Remove the beef and cook the sliced onions until soft. Return the beef to the pot, add beer, thyme, and bay leaves. Spread mustard on a slice of bread and place it on top. Cover and simmer slowly until the beef is tender and the sauce thickens.",
+      "ja": "牛肉を食べやすい大きさに切り、バターで焼き色をつけます。牛肉を取り出し、薄切りにした玉ねぎを柔らかくなるまで炒めます。牛肉を鍋に戻し、ビール、タイム、ローリエを加えます。パンにマスタードを塗って上に置きます。ふたをして弱火でじっくり煮込み、牛肉が柔らかくなり、ソースにとろみがついたら完成です。"
+    }
+  },
+  "image": "Pictures/Carbonade Flamande.jpg"
+}

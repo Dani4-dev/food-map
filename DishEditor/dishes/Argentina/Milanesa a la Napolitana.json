@@ -1,0 +1,27 @@
+{
+  "id": "5e8a1c46-0f79-4b25-d364-7a2e9c5f1380",
+  "createdAt": "2026-10-22T00:50:00Z",
+  "name": {
+    "en": "Milanesa a la Napolitana",
+    "ja": "ミラネーサ・ア・ラ・ナポリターナ"
+  },
+  "origin": {
+    "country": "ARG"
+  },
+  "updatedAt": "2026-10-22T02:15:16.758893+00:00",
+  "description": {
+    "en": "An Argentine variation of breaded meat cutlets topped with tomato sauce, ham, and melted cheese. It is commonly made with beef or chicken and served with fries or salad.",
+    "ja": "牛肉や鶏肉のカツレツにトマトソース、ハム、溶けたチーズをのせたアルゼンチン風の料理です。フライドポテトやサラダと一緒に食べられます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Thin beef or chicken cutlets, eggs, breadcrumbs, flour, garlic, parsley, salt, black pepper, tomato sauce, ham, mozzarella cheese, and oil.",
+      "ja": "薄切りの牛肉または鶏肉、卵、パン粉、小麦粉、ニンニク、パセリ、塩、黒コショウ、トマトソース、ハム、モッツァレラチーズ、油。"
+    },
+    "preparation": {
+      "en": "Season the cutlets with salt, pepper, garlic, and parsley. Coat each piece in flour, beaten egg, and breadcrumbs. Fry in oil until golden and cooked through. Place the cutlets on a baking tray, spread with tomato sauce, add ham and mozzarella, and bake until the cheese melts and bubbles. Serve hot.",
+      "ja": "肉に塩、コショウ、ニンニク、パセリで味をつけます。小麦粉、溶き卵、パン粉の順につけます。油で両面がきつね色になり、中まで火が通るように揚げます。天板に肉を並べ、トマトソース、ハム、モッツァレラチーズをのせます。チーズが溶けて泡立つまでオーブンで焼き、熱いうちに提供します。"
+    }
+  },
+  "image": "Pictures/Milanesa a la Napolitana.jpg"
+}
