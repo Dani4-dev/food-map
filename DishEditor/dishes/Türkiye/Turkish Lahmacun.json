@@ -1,0 +1,28 @@
+{
+  "id": "f36c7b19-2a80-4ce5-b671-8d0f3e2b7596",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Turkish Lahmacun",
+    "ja": "トルコのラフマジュン"
+  },
+  "origin": {
+    "country": "TUR",
+    "region": "Southeastern Anatolia"
+  },
+  "updatedAt": "2026-10-29T01:49:49.436744+00:00",
+  "description": {
+    "en": "Lahmacun is a thin, crispy Turkish flatbread topped with a mixture of minced meat, tomatoes, peppers, onions, and herbs. It is often served with parsley, lemon, and fresh vegetables.",
+    "ja": "ラフマジュンは、薄い生地にひき肉、トマト、唐辛子、玉ねぎ、ハーブなどをのせて焼く、トルコの薄焼きパン料理です。パセリやレモン、新鮮な野菜と一緒に食べます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Flour, yeast, water, minced beef or lamb, tomatoes, red pepper, onion, parsley, paprika, cumin, and salt.",
+      "ja": "小麦粉、イースト、水、牛または羊のひき肉、トマト、赤唐辛子、玉ねぎ、パセリ、パプリカ、クミン、塩。"
+    },
+    "preparation": {
+      "en": "Prepare a thin dough. Mix the minced meat with finely chopped vegetables, herbs, and spices. Spread the mixture over the dough and bake in a very hot oven until crisp and cooked through.",
+      "ja": "薄い生地を作ります。ひき肉に細かく刻んだ野菜、ハーブ、香辛料を混ぜ、生地の上に薄く広げます。高温のオーブンで、パリッとして中まで火が通るまで焼きます。"
+    }
+  },
+  "image": "Pictures/Turkish Lahmacun.jpg"
+}

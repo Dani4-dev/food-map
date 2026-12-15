@@ -1,0 +1,27 @@
+{
+  "id": "b07e8f65-c039-4196-e5b7-3c4d9a0f6285",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Balaleet",
+    "ja": "バラリート"
+  },
+  "origin": {
+    "country": "QAT"
+  },
+  "updatedAt": "2026-10-29T01:45:21.782090+00:00",
+  "description": {
+    "en": "Balaleet is a sweet vermicelli dish popular in Qatar and other Gulf countries. It is flavored with sugar, cardamom, and saffron and is often served with an omelet for breakfast.",
+    "ja": "バラリートは、カタールや湾岸諸国で人気の甘い細麺料理です。砂糖、カルダモン、サフランで味付けし、朝食にはオムレツを添えることがよくあります。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Vermicelli noodles, sugar, butter, cardamom, saffron, eggs, and salt.",
+      "ja": "細い麺、砂糖、バター、カルダモン、サフラン、卵、塩。"
+    },
+    "preparation": {
+      "en": "Boil the vermicelli and drain it. Mix with butter, sugar, cardamom, and saffron. Cook beaten eggs as a thin omelet and serve it on top of the noodles.",
+      "ja": "細い麺をゆでて水を切ります。バター、砂糖、カルダモン、サフランを混ぜます。溶き卵で薄いオムレツを作り、麺の上にのせて食べます。"
+    }
+  },
+  "image": "Pictures/Balaleet.jpg"
+}

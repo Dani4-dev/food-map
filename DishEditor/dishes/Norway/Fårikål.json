@@ -1,0 +1,28 @@
+{
+  "id": "3a71c2d4-5e86-4f90-a123-7b8c9d0e1234",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Farikal",
+    "ja": "フォーリコール"
+  },
+  "origin": {
+    "country": "NOR",
+    "region": "Norway"
+  },
+  "updatedAt": "2026-11-05T01:35:44.241305+00:00",
+  "description": {
+    "en": "Fårikål is a traditional Norwegian lamb and cabbage stew. It is slowly cooked with black pepper and salt and is often enjoyed during autumn.",
+    "ja": "フォーリコールは、羊肉とキャベツを使ったノルウェーの伝統的な煮込み料理です。黒こしょうと塩で味付けし、じっくり煮込みます。秋によく食べられます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Lamb, cabbage, whole black peppercorns, salt, and water.",
+      "ja": "羊肉、キャベツ、粒黒こしょう、塩、水。"
+    },
+    "preparation": {
+      "en": "Cut the lamb and cabbage into pieces. Place them in layers in a large pot with black pepper and salt. Add water and simmer slowly until the meat and cabbage become tender.",
+      "ja": "羊肉とキャベツを食べやすい大きさに切ります。鍋に黒こしょうと塩を入れながら交互に重ねます。水を加え、肉とキャベツが柔らかくなるまでじっくり煮込みます。"
+    }
+  },
+  "image": "Pictures/Farikal.jpg"
+}

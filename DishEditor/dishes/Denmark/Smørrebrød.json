@@ -1,0 +1,28 @@
+{
+  "id": "e4f5a6b7-8901-4abc-9def-523456789001",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Smorrebrod",
+    "ja": "スモーブロー"
+  },
+  "origin": {
+    "country": "DNK",
+    "region": "Denmark"
+  },
+  "updatedAt": "2026-11-05T04:55:21.584882+00:00",
+  "description": {
+    "en": "Smørrebrød is a traditional Danish open-faced sandwich made with buttered rye bread and various toppings such as pickled herring, boiled eggs, roast beef, or shrimp.",
+    "ja": "スモーブローは、バターを塗ったライ麦パンに、ニシンの酢漬け、ゆで卵、ローストビーフ、エビなどをのせたデンマークの伝統的なオープンサンドイッチです。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Dark rye bread, butter, pickled herring, boiled eggs, roast beef or cooked shrimp, cucumber, red onion, and fresh dill.",
+      "ja": "黒いライ麦パン、バター、ニシンの酢漬け、ゆで卵、ローストビーフまたはゆでたエビ、きゅうり、赤玉ねぎ、ディル。"
+    },
+    "preparation": {
+      "en": "Spread butter on slices of rye bread. Add toppings such as pickled herring, sliced boiled eggs, roast beef, or shrimp. Garnish with cucumber, red onion, and dill. Serve open-faced without another slice of bread on top.",
+      "ja": "ライ麦パンにバターを塗ります。ニシンの酢漬け、スライスしたゆで卵、ローストビーフ、またはエビなどをのせます。きゅうり、赤玉ねぎ、ディルを飾り、上にパンを重ねずにそのまま出します。"
+    }
+  },
+  "image": "Pictures/Smorrebrod.jpg"
+}

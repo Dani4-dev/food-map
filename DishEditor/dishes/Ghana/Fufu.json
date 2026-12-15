@@ -1,0 +1,28 @@
+{
+  "id": "a1c2e3f4-5678-4abc-9def-123456789004",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Fufu",
+    "ja": "フフ"
+  },
+  "origin": {
+    "country": "GHA",
+    "region": "Southern Ghana"
+  },
+  "updatedAt": "2026-11-05T01:48:01.310115+00:00",
+  "description": {
+    "en": "Fufu is a popular staple food in Ghana made by pounding boiled cassava and plantain or yam into a smooth, stretchy dough. It is commonly eaten with soup.",
+    "ja": "フフは、ゆでたキャッサバとプランテン、またはヤムイモをついて作るガーナの主食です。なめらかで粘りのある生地にし、スープと一緒に食べます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Cassava, unripe plantain or yam, and water.",
+      "ja": "キャッサバ、熟していないプランテンまたはヤムイモ、水。"
+    },
+    "preparation": {
+      "en": "Peel and cut the cassava and plantain or yam. Boil until soft, drain, and pound together in a mortar until smooth and stretchy. Shape into balls and serve with soup.",
+      "ja": "キャッサバとプランテン、またはヤムイモの皮をむいて切ります。柔らかくなるまでゆでて水を切り、なめらかで粘りが出るまで一緒につきます。丸く形を整え、スープと一緒に出します。"
+    }
+  },
+  "image": "Pictures/Fufu.jpg"
+}

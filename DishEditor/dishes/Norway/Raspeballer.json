@@ -1,0 +1,28 @@
+{
+  "id": "5c93e4f6-7a08-4b12-c345-9d0e1f2a3456",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Raspeballer",
+    "ja": "ラスペバッレル"
+  },
+  "origin": {
+    "country": "NOR",
+    "region": "Western Norway"
+  },
+  "updatedAt": "2026-11-05T01:38:25.220085+00:00",
+  "description": {
+    "en": "Raspeballer are traditional Norwegian potato dumplings made with grated potatoes and flour. They are usually boiled and served with salted meat, bacon, or butter.",
+    "ja": "ラスペバッレルは、すりおろしたジャガイモと小麦粉などで作るノルウェーの伝統的な団子料理です。ゆでて、塩漬け肉やベーコン、バターなどと一緒に食べます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Raw potatoes, cooked potatoes, barley flour or wheat flour, salt, and bacon or salted meat.",
+      "ja": "生のジャガイモ、ゆでたジャガイモ、大麦粉または小麦粉、塩、ベーコンまたは塩漬け肉。"
+    },
+    "preparation": {
+      "en": "Grate the raw potatoes and mix them with mashed cooked potatoes, flour, and salt. Shape the mixture into balls. Boil them in salted water until cooked. Serve with bacon or salted meat.",
+      "ja": "生のジャガイモをすりおろし、つぶしたゆでジャガイモ、小麦粉、塩と混ぜます。丸い形に整え、塩水で火が通るまでゆでます。ベーコンや塩漬け肉と一緒に盛り付けます。"
+    }
+  },
+  "image": "Pictures/Raspeballer.jpg"
+}

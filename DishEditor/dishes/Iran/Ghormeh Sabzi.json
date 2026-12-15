@@ -1,0 +1,28 @@
+{
+  "id": "2b53c8d0-7e94-4f62-a031-4c9d6e8f2157",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Ghormeh Sabzi",
+    "ja": "ゴルメ・サブジ"
+  },
+  "origin": {
+    "country": "IRN",
+    "region": "Iran"
+  },
+  "updatedAt": "2026-10-29T02:13:44.428558+00:00",
+  "description": {
+    "en": "Ghormeh Sabzi is a traditional Iranian herb stew made with fresh herbs, beans, dried lime, and usually beef or lamb. It is slowly cooked and commonly served with rice.",
+    "ja": "ゴルメ・サブジは、新鮮なハーブ、豆、乾燥ライム、牛肉または羊肉を使ったイランの伝統的な煮込み料理です。じっくり煮込み、ご飯と一緒に食べます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Parsley, cilantro, chives or green onions, fenugreek, kidney beans, beef or lamb, dried lime, onion, turmeric, oil, and salt.",
+      "ja": "パセリ、コリアンダー、チャイブまたは青ねぎ、フェヌグリーク、キドニービーンズ、牛肉または羊肉、乾燥ライム、玉ねぎ、ターメリック、油、塩。"
+    },
+    "preparation": {
+      "en": "Chop and fry the herbs. Brown the meat with onion and turmeric. Add the beans, herbs, water, and dried lime. Simmer for several hours until the meat is tender, then serve with rice.",
+      "ja": "ハーブを刻んで炒めます。玉ねぎとターメリックで肉を炒めます。豆、ハーブ、水、乾燥ライムを加えます。肉が柔らかくなるまで数時間煮込み、ご飯と一緒に盛り付けます。"
+    }
+  },
+  "image": "Pictures/Ghormeh Sabzi.jpg"
+}

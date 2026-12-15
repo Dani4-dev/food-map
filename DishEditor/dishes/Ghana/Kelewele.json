@@ -1,0 +1,28 @@
+{
+  "id": "a1c2e3f4-5678-4abc-9def-123456789006",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Kelewele",
+    "ja": "ケレウェレ"
+  },
+  "origin": {
+    "country": "GHA",
+    "region": "Ghana"
+  },
+  "updatedAt": "2026-11-05T01:46:47.210803+00:00",
+  "description": {
+    "en": "Kelewele is a popular Ghanaian street food made from ripe plantain seasoned with ginger, pepper, and spices, then fried until golden and slightly crisp.",
+    "ja": "ケレウェレは、熟したプランテンにしょうが、唐辛子、スパイスで味をつけ、きつね色になるまで揚げたガーナの人気の屋台料理です。外側は少しカリッとしています。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Ripe plantains, fresh ginger, chili pepper, onion, salt, ground cloves or other spices, and vegetable oil for frying.",
+      "ja": "熟したプランテン、生のしょうが、唐辛子、玉ねぎ、塩、クローブなどのスパイス、揚げ油。"
+    },
+    "preparation": {
+      "en": "Peel the plantains and cut them into small cubes. Mix with grated ginger, chopped onion, chili, salt, and spices. Let them rest briefly, then deep-fry in hot oil until golden brown and crisp around the edges. Drain and serve warm.",
+      "ja": "プランテンの皮をむき、小さな角切りにします。すりおろしたしょうが、刻んだ玉ねぎ、唐辛子、塩、スパイスと混ぜます。少し置いてから、熱した油で周りがきつね色になり、少しカリッとするまで揚げます。油を切り、温かいうちに出します。"
+    }
+  },
+  "image": "Pictures/Kelewele.jpg"
+}

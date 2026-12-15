@@ -1,0 +1,28 @@
+{
+  "id": "d3e4f5a6-7890-4abc-9def-423456789004",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Tashreeb",
+    "ja": "タシュリーブ"
+  },
+  "origin": {
+    "country": "IRQ",
+    "region": "Iraq"
+  },
+  "updatedAt": "2026-11-05T04:59:57.096977+00:00",
+  "description": {
+    "en": "Tashreeb is a traditional Iraqi dish made by soaking pieces of thin flatbread in a flavorful meat and vegetable broth. It is commonly prepared with lamb or chicken and served as a hearty meal.",
+    "ja": "タシュリーブは、薄いパンを肉や野菜のうま味が入ったスープに浸して作るイラクの伝統料理です。羊肉や鶏肉を使うことが多く、食べ応えのある料理です。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Thin Iraqi flatbread, lamb or chicken, onions, tomatoes, chickpeas, potatoes, garlic, tomato paste, dried lime, turmeric, salt, and black pepper.",
+      "ja": "薄いイラクの平たいパン、羊肉または鶏肉、玉ねぎ、トマト、ひよこ豆、じゃがいも、にんにく、トマトペースト、乾燥ライム、ターメリック、塩、黒こしょう。"
+    },
+    "preparation": {
+      "en": "Cook the lamb or chicken with onions, garlic, tomatoes, chickpeas, potatoes, tomato paste, dried lime, and spices in water until tender. Tear the flatbread into pieces and place them in a serving dish. Pour the hot broth and vegetables over the bread, then add the meat on top. Allow the bread to soak up the broth before serving.",
+      "ja": "羊肉または鶏肉を、玉ねぎ、にんにく、トマト、ひよこ豆、じゃがいも、トマトペースト、乾燥ライム、スパイスと一緒に、水で柔らかくなるまで煮ます。平たいパンをちぎって器に入れます。熱いスープと野菜をパンにかけ、その上に肉をのせます。パンにスープを十分に吸わせてから食べます。"
+    }
+  },
+  "image": "Pictures/Tashreeb.jpg"
+}

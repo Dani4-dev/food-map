@@ -1,0 +1,29 @@
+{
+  "id": "1a42b7c9-6d83-4e51-9f20-3b8c5d7e1046",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Persian Chelo Kebab",
+    "ja": "イラン風チェロ・ケバブ"
+  },
+  "origin": {
+    "country": "IRN",
+    "region": "Tehran Province",
+    "city": "Tehran"
+  },
+  "updatedAt": "2026-10-29T02:17:09.099638+00:00",
+  "description": {
+    "en": "Chelo Kebab is one of Iran's best-known dishes. It consists of grilled meat kebabs served with steamed saffron rice, grilled tomatoes, and sometimes fresh herbs.",
+    "ja": "チェロ・ケバブは、イランを代表する有名な料理の一つです。焼いた肉のケバブをサフラン入りのご飯や焼きトマト、ときには新鮮なハーブと一緒に食べます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Lamb or beef, basmati rice, saffron, onion, butter, salt, black pepper, and tomatoes.",
+      "ja": "羊肉または牛肉、バスマティライス、サフラン、玉ねぎ、バター、塩、黒こしょう、トマト。"
+    },
+    "preparation": {
+      "en": "Marinate the meat with grated onion, salt, and pepper. Grill the meat and tomatoes. Cook the rice separately and add saffron for color and aroma. Serve the kebab with the rice.",
+      "ja": "肉をすりおろした玉ねぎ、塩、黒こしょうに漬け込みます。肉とトマトを焼きます。ご飯を別に炊き、サフランを加えて香りと色を付けます。ご飯と一緒にケバブを盛り付けます。"
+    }
+  },
+  "image": "Pictures/Persian Chelo Kebab.jpg"
+}

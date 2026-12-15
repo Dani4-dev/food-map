@@ -1,0 +1,27 @@
+{
+  "id": "c18f9076-d14a-42a7-f6c8-4d5e0b1a7396",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Luqaimat",
+    "ja": "ルゲイマート"
+  },
+  "origin": {
+    "country": "QAT"
+  },
+  "updatedAt": "2026-10-29T01:46:01.549093+00:00",
+  "description": {
+    "en": "Luqaimat are small golden fried dough balls enjoyed in Qatar and across the Gulf region. They are crispy outside, soft inside, and often drizzled with date syrup.",
+    "ja": "ルゲイマートは、カタールや湾岸地域で親しまれている小さな揚げ菓子です。外はカリッと、中は柔らかく、デーツシロップをかけて食べることが多いです。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Flour, yeast, sugar, water, salt, oil, and date syrup.",
+      "ja": "小麦粉、イースト、砂糖、水、塩、油、デーツシロップ。"
+    },
+    "preparation": {
+      "en": "Mix flour, yeast, sugar, water, and salt to make a soft batter. Let it rise, then drop small portions into hot oil and fry until golden. Drizzle with date syrup before serving.",
+      "ja": "小麦粉、イースト、砂糖、水、塩を混ぜて柔らかい生地を作り、発酵させます。小さく丸めて熱い油で黄金色になるまで揚げます。食べる前にデーツシロップをかけます。"
+    }
+  },
+  "image": "Pictures/Luqaimat.jpg"
+}

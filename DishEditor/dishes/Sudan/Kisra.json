@@ -1,0 +1,28 @@
+{
+  "id": "8b213c45-6d78-4e90-b123-4f5a6c7d8902",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Sudanese Kisra",
+    "ja": "スーダン風キスラ"
+  },
+  "origin": {
+    "country": "SDN",
+    "region": "Sudan"
+  },
+  "updatedAt": "2026-11-05T01:22:19.518973+00:00",
+  "description": {
+    "en": "Kisra is a traditional thin flatbread from Sudan, commonly made from sorghum or millet flour. It is often served with stews and vegetable sauces.",
+    "ja": "キスラは、ソルガムやキビの粉から作るスーダンの伝統的な薄いパンです。煮込み料理や野菜のソースと一緒に食べます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Sorghum flour or millet flour, water, and a little salt.",
+      "ja": "ソルガム粉またはキビ粉、水、少量の塩。"
+    },
+    "preparation": {
+      "en": "Mix the flour with water and allow the batter to ferment. Spread a thin layer on a hot flat pan and cook briefly until set. Serve with stew or sauce.",
+      "ja": "粉と水を混ぜて発酵させます。熱した平らな鍋に薄く広げ、火が通るまで短時間焼きます。煮込み料理やソースと一緒に食べます。"
+    }
+  },
+  "image": "Pictures/Sudanese Kisra.jpg"
+}

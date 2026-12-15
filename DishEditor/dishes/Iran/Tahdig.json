@@ -1,0 +1,28 @@
+{
+  "id": "5e86f103-ab27-4295-d364-7f2a9b1c5480",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Tahdig",
+    "ja": "ターディーグ"
+  },
+  "origin": {
+    "country": "IRN",
+    "region": "Iran"
+  },
+  "updatedAt": "2026-10-29T02:17:41.032876+00:00",
+  "description": {
+    "en": "Tahdig is a beloved Iranian rice dish known for its golden, crispy crust at the bottom of the pot. It can be made with rice alone or with layers of potato or flatbread.",
+    "ja": "ターディーグは、鍋の底にできる黄金色のカリカリとした部分が特徴の、イランで親しまれているご飯料理です。ご飯だけでなく、ジャガイモや薄いパンを使って作ることもあります。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Long-grain rice, water, salt, oil or butter, and optional potatoes, flatbread, or saffron.",
+      "ja": "長粒米、水、塩、油またはバター、お好みでジャガイモ、薄いパン、サフラン。"
+    },
+    "preparation": {
+      "en": "Parboil the rice and drain it. Heat oil or butter in a pot and arrange potato slices or flatbread on the bottom if desired. Add the rice, cover, and cook over low heat until the bottom becomes golden and crispy.",
+      "ja": "米を少しゆでて湯を切ります。鍋に油またはバターを熱し、お好みでジャガイモの薄切りやパンを底に敷きます。米を加えてふたをし、弱火で底が黄金色になり、カリカリになるまで加熱します。"
+    }
+  },
+  "image": "Pictures/Tahdig.jpg"
+}

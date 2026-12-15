@@ -1,0 +1,28 @@
+{
+  "id": "a1c2e3f4-5678-4abc-9def-123456789002",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Waakye",
+    "ja": "ワーチェ"
+  },
+  "origin": {
+    "country": "GHA",
+    "region": "Northern Ghana"
+  },
+  "updatedAt": "2026-11-05T01:45:25.733347+00:00",
+  "description": {
+    "en": "Waakye is a traditional Ghanaian dish made by cooking rice and beans together with dried sorghum leaves, which give the food a reddish-brown color.",
+    "ja": "ワーチェは、米と豆を乾燥させたソルガムの葉と一緒に炊くガーナの伝統料理です。葉によって赤茶色になります。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Rice, black-eyed peas or cowpeas, dried sorghum leaves, water, and salt.",
+      "ja": "米、黒目豆またはササゲ、乾燥したソルガムの葉、水、塩。"
+    },
+    "preparation": {
+      "en": "Wash and soak the beans, then boil them with the sorghum leaves until partly tender. Add washed rice, water, and salt. Cook together until the beans and rice are soft and the liquid has been absorbed.",
+      "ja": "豆を洗って水に浸し、ソルガムの葉と一緒に少し柔らかくなるまで煮ます。洗った米、水、塩を加えます。豆と米が柔らかくなり、水分がなくなるまで一緒に炊きます。"
+    }
+  },
+  "image": "Pictures/Waakye.jpg"
+}

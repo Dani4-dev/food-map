@@ -1,0 +1,28 @@
+{
+  "id": "8f26b7c9-0d31-4e45-f678-2a3b4c5d6789",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Svele",
+    "ja": "スヴェレ"
+  },
+  "origin": {
+    "country": "NOR",
+    "region": "Western Norway"
+  },
+  "updatedAt": "2026-11-05T01:38:50.522214+00:00",
+  "description": {
+    "en": "Svele is a traditional Norwegian thick pancake, especially popular along the western coast. It is often served with butter and brown cheese or sugar.",
+    "ja": "スヴェレは、ノルウェー西海岸で特に人気のある伝統的な厚いパンケーキです。バターやブラウンチーズ、砂糖などを添えて食べます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Wheat flour, eggs, milk or buttermilk, sugar, baking soda, baking powder, and butter.",
+      "ja": "小麦粉、卵、牛乳またはバターミルク、砂糖、重曹、ベーキングパウダー、バター。"
+    },
+    "preparation": {
+      "en": "Mix the flour, eggs, milk, sugar, baking soda, and baking powder into a smooth batter. Let it rest briefly. Pour small portions onto a hot pan and cook both sides until golden. Serve with butter or brown cheese.",
+      "ja": "小麦粉、卵、牛乳、砂糖、重曹、ベーキングパウダーを混ぜて、なめらかな生地を作ります。少し休ませます。熱したフライパンに小分けにして流し、両面がきつね色になるまで焼きます。バターやブラウンチーズを添えて食べます。"
+    }
+  },
+  "image": "Pictures/Svele.jpg"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "b1e2c3d4-5678-4abc-9def-223456789006",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Speculoos",
+    "ja": "スペキュロス"
+  },
+  "origin": {
+    "country": "BEL",
+    "region": "Belgium"
+  },
+  "updatedAt": "2026-11-05T02:48:31.312997+00:00",
+  "description": {
+    "en": "Speculoos is a traditional Belgian spiced biscuit, usually thin, crisp, and flavored with spices such as cinnamon, nutmeg, cloves, and ginger. It is often enjoyed with coffee.",
+    "ja": "スペキュロスは、シナモン、ナツメグ、クローブ、しょうがなどのスパイスで風味をつけたベルギーの伝統的なビスケットです。薄くてカリッとした食感があり、コーヒーと一緒によく食べられます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Wheat flour, brown sugar, butter, egg, cinnamon, nutmeg, cloves, ginger, baking soda, and a little salt.",
+      "ja": "小麦粉、ブラウンシュガー、バター、卵、シナモン、ナツメグ、クローブ、しょうが、重曹、少量の塩。"
+    },
+    "preparation": {
+      "en": "Mix the flour, brown sugar, spices, baking soda, and salt. Add butter and egg, then knead into a firm dough. Chill the dough, roll it out thinly, and cut into shapes. Bake in a preheated oven until the biscuits are firm and lightly browned. Cool before serving.",
+      "ja": "小麦粉、ブラウンシュガー、スパイス、重曹、塩を混ぜます。バターと卵を加え、しっかりした生地になるまでこねます。生地を冷やし、薄く伸ばして好きな形に切ります。予熱したオーブンで、固くなり薄く焼き色がつくまで焼きます。冷ましてから食べます。"
+    }
+  },
+  "image": "Pictures/Speculoos.jpg"
+}

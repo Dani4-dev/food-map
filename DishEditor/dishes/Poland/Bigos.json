@@ -1,0 +1,28 @@
+{
+  "id": "c2d3e4f5-6789-4abc-9def-323456789002",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Bigos",
+    "ja": "ビゴス"
+  },
+  "origin": {
+    "country": "POL",
+    "region": "Poland"
+  },
+  "updatedAt": "2026-11-05T02:41:12.195965+00:00",
+  "description": {
+    "en": "Bigos is a traditional Polish hunter's stew made with sauerkraut, fresh cabbage, different kinds of meat, and sausage. It is slowly cooked to develop a rich and savory flavor.",
+    "ja": "ビゴスは、ザワークラウト、生のキャベツ、さまざまな肉、ソーセージを使ったポーランドの伝統的な煮込み料理です。じっくり煮込むことで、深い味わいになります。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Sauerkraut, fresh cabbage, pork, smoked sausage, onions, dried mushrooms, tomato paste, bay leaves, black pepper, and vegetable oil.",
+      "ja": "ザワークラウト、生キャベツ、豚肉、燻製ソーセージ、玉ねぎ、乾燥きのこ、トマトペースト、ローリエ、黒こしょう、植物油。"
+    },
+    "preparation": {
+      "en": "Chop the cabbage and onions. Brown the pork and sausage in a pot, then add the onions, sauerkraut, fresh cabbage, and soaked mushrooms. Add tomato paste, bay leaves, and pepper with a little water. Cover and simmer slowly until the meat and cabbage become tender and the flavors combine.",
+      "ja": "キャベツと玉ねぎを切ります。鍋で豚肉とソーセージに焼き色をつけ、玉ねぎ、ザワークラウト、生キャベツ、水で戻したきのこを加えます。トマトペースト、ローリエ、こしょう、少量の水を加えます。ふたをして、肉とキャベツが柔らかくなり、味がなじむまで弱火で煮込みます。"
+    }
+  },
+  "image": "Pictures/Bigos.jpg"
+}

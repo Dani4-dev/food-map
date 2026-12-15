@@ -1,0 +1,28 @@
+{
+  "id": "c2d3e4f5-6789-4abc-9def-323456789004",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Golabki",
+    "ja": "ゴウォンプキ"
+  },
+  "origin": {
+    "country": "POL",
+    "region": "Poland"
+  },
+  "updatedAt": "2026-11-05T02:41:42.323669+00:00",
+  "description": {
+    "en": "Gołąbki are traditional Polish cabbage rolls filled with a mixture of minced meat and rice. They are usually cooked in a tomato sauce and served warm.",
+    "ja": "ゴウォンプキは、ひき肉と米を混ぜた具をキャベツの葉で包むポーランドの伝統料理です。通常はトマトソースで煮込んで、温かいうちに食べます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "White cabbage, minced pork or beef, rice, onion, salt, black pepper, tomato passata, and vegetable oil.",
+      "ja": "白キャベツ、豚肉または牛肉のひき肉、米、玉ねぎ、塩、黒こしょう、トマトパッサータ、植物油。"
+    },
+    "preparation": {
+      "en": "Cook the rice until partly tender. Mix it with minced meat, chopped onion, salt, and pepper. Soften the cabbage leaves in boiling water. Place some filling on each leaf, fold the sides, and roll it up. Arrange the rolls in a pot, cover with tomato sauce, and simmer until the cabbage and filling are fully cooked.",
+      "ja": "米を少し硬めに炊きます。ひき肉、刻んだ玉ねぎ、塩、こしょうと混ぜます。キャベツの葉を熱湯で柔らかくします。それぞれの葉に具をのせ、両側を折って巻きます。鍋に並べ、トマトソースをかけて、キャベツと具に火が通るまで煮込みます。"
+    }
+  },
+  "image": "Pictures/Golabki.jpg"
+}

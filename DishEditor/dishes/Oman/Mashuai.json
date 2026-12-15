@@ -1,0 +1,27 @@
+{
+  "id": "f43c0b86-5d97-4012-c348-7e0f4b9d5163",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Mashuai",
+    "ja": "マシュアイ"
+  },
+  "origin": {
+    "country": "OMN"
+  },
+  "updatedAt": "2026-10-29T01:52:45.043111+00:00",
+  "description": {
+    "en": "Mashuai is a traditional Omani seafood dish made with roasted kingfish, often served with lemon-flavored rice. It is known for its simple seasoning and fresh fish flavor.",
+    "ja": "マシュアイは、焼いたキングフィッシュを使うオマーンの伝統的な魚料理です。レモン風味のご飯と一緒に食べることが多く、魚の風味を楽しめます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Kingfish, lemon juice, garlic, cumin, coriander, turmeric, salt, black pepper, oil, and rice.",
+      "ja": "キングフィッシュ、レモン汁、にんにく、クミン、コリアンダー、ターメリック、塩、黒こしょう、油、米。"
+    },
+    "preparation": {
+      "en": "Season the fish with lemon juice, garlic, spices, salt, and oil. Roast or grill until cooked through. Prepare rice and serve it with the fish and extra lemon.",
+      "ja": "魚にレモン汁、にんにく、香辛料、塩、油で味をつけます。中まで火が通るまで焼きます。ご飯を用意し、魚とレモンを添えて食べます。"
+    }
+  },
+  "image": "Pictures/Mashuai.jpg"
+}

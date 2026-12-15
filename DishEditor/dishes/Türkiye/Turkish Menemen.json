@@ -1,0 +1,29 @@
+{
+  "id": "d14a5f97-0e68-4ac3-9459-6b8d1c0f5374",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Menemen",
+    "ja": "メネメン"
+  },
+  "origin": {
+    "country": "TUR",
+    "region": "Aegean Region",
+    "city": "Menemen"
+  },
+  "updatedAt": "2026-10-29T01:51:10.820505+00:00",
+  "description": {
+    "en": "Menemen is a popular Turkish breakfast dish made with eggs, tomatoes, and green peppers. It is usually cooked in a pan and eaten with fresh bread.",
+    "ja": "メネメンは、卵、トマト、青唐辛子などを使ったトルコで人気の朝食料理です。フライパンで調理し、焼きたてのパンと一緒に食べます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Eggs, tomatoes, green peppers, onion (optional), olive oil or butter, and salt.",
+      "ja": "卵、トマト、青唐辛子、玉ねぎ（お好みで）、オリーブオイルまたはバター、塩。"
+    },
+    "preparation": {
+      "en": "Chop the tomatoes and peppers. Cook them in olive oil or butter until soft. Add the eggs and stir gently until they are cooked but still soft.",
+      "ja": "トマトと青唐辛子を切ります。オリーブオイルまたはバターで柔らかくなるまで炒めます。卵を加え、柔らかさが残る程度にゆっくり混ぜながら火を通します。"
+    }
+  },
+  "image": "Pictures/Menemen.jpg"
+}

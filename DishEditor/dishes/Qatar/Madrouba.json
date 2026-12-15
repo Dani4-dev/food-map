@@ -1,0 +1,27 @@
+{
+  "id": "a96d7e54-bf28-4085-d4a6-2b3c8f9e5174",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Madrouba",
+    "ja": "マドルーバ"
+  },
+  "origin": {
+    "country": "QAT"
+  },
+  "updatedAt": "2026-10-29T01:46:57.392851+00:00",
+  "description": {
+    "en": "Madrouba is a comforting Gulf dish enjoyed in Qatar. It is prepared with rice, chicken, and spices, cooked until soft and thick.",
+    "ja": "マドルーバはカタールで親しまれている湾岸地域の料理です。米、鶏肉、香辛料を柔らかく、とろみが出るまで煮込んで作ります。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Rice, chicken, onion, garlic, cardamom, turmeric, salt, water, and butter.",
+      "ja": "米、鶏肉、玉ねぎ、にんにく、カルダモン、ターメリック、塩、水、バター。"
+    },
+    "preparation": {
+      "en": "Cook the chicken with onion, garlic, spices, and water. Add rice and continue cooking until everything becomes very soft. Mash and stir until thick and creamy, then add butter before serving.",
+      "ja": "鶏肉を玉ねぎ、にんにく、香辛料、水と一緒に煮ます。米を加え、全体がとても柔らかくなるまで煮込みます。つぶしながら混ぜ、とろみが出たらバターを加えます。"
+    }
+  },
+  "image": "Pictures/Madrouba.jpg"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "e4f5a6b7-8901-4abc-9def-523456789003",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Stegt Flaesk med Persillesovs",
+    "ja": "ステクト・フレスク・メズ・ペルシレソース"
+  },
+  "origin": {
+    "country": "DNK",
+    "region": "Denmark"
+  },
+  "updatedAt": "2026-11-05T04:55:54.931806+00:00",
+  "description": {
+    "en": "Stegt flæsk med persillesovs is a classic Danish dish of crispy fried pork belly served with boiled potatoes and a creamy parsley sauce. It is recognized as Denmark's national dish.",
+    "ja": "ステクト・フレスク・メズ・ペルシレソースは、カリッと焼いた豚バラ肉を、ゆでたじゃがいもとクリーミーなパセリソースと一緒に食べるデンマークの伝統料理です。デンマークの国民食として知られています。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Pork belly slices, potatoes, butter, wheat flour, milk, fresh parsley, salt, and black pepper.",
+      "ja": "豚バラ肉のスライス、じゃがいも、バター、小麦粉、牛乳、生パセリ、塩、黒こしょう。"
+    },
+    "preparation": {
+      "en": "Season the pork belly slices with salt and fry or roast them until golden and crispy. Boil the potatoes until tender. Melt butter in a saucepan, stir in flour, and gradually add milk to make a smooth sauce. Add chopped parsley, salt, and pepper. Serve the crispy pork with potatoes and parsley sauce.",
+      "ja": "豚バラ肉に塩を振り、きつね色でカリッとするまで焼くか揚げ焼きにします。じゃがいもは柔らかくなるまでゆでます。鍋でバターを溶かし、小麦粉を混ぜ、牛乳を少しずつ加えてなめらかなソースを作ります。刻んだパセリ、塩、こしょうを加えます。豚肉とじゃがいもにパセリソースを添えて出します。"
+    }
+  },
+  "image": "Pictures/Stegt Flaesk med Persillesovs.jpg"
+}

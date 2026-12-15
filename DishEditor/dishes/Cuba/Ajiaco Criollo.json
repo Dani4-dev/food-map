@@ -1,0 +1,28 @@
+{
+  "id": "a1b2c3d4-1005-4abc-9def-623456789005",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Ajiaco Criollo",
+    "ja": "アヒアコ・クリオージョ"
+  },
+  "origin": {
+    "country": "CUB",
+    "region": "Cuba",
+    "city": ""
+  },
+  "description": {
+    "en": "Ajiaco Criollo is a traditional Cuban stew made with different meats, root vegetables, corn, and seasonings. It is known for its rich flavor and thick texture.",
+    "ja": "アヒアコ・クリオージョは、さまざまな肉、根菜、トウモロコシ、香辛料を使ったキューバの伝統的な煮込み料理です。濃厚な味ととろみのある食感が特徴です。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Beef or pork, chicken, cassava, malanga, sweet potatoes, potatoes, corn, pumpkin, onions, garlic, tomatoes, lime juice, and salt.",
+      "ja": "牛肉または豚肉、鶏肉、キャッサバ、マランガ（根菜）、さつまいも、じゃがいも、トウモロコシ、かぼちゃ、玉ねぎ、ニンニク、トマト、ライム果汁、塩。"
+    },
+    "preparation": {
+      "en": "Cook the meat in water until it begins to soften. Add the chopped root vegetables and corn. Add onions, garlic, tomatoes, and seasonings. Simmer until the meat and vegetables are tender and the broth becomes thick.",
+      "ja": "肉を水で煮て、柔らかくなり始めたら、切った根菜とトウモロコシを加えます。玉ねぎ、ニンニク、トマト、調味料も加えます。肉と野菜が柔らかくなり、スープにとろみが出るまで煮込みます。"
+    }
+  },
+  "image": "Pictures/Ajiaco Criollo.jpeg"
+}

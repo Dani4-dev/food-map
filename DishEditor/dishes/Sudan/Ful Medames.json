@@ -1,0 +1,28 @@
+{
+  "id": "7a102b34-5c67-4d89-a012-3e4f5b6c7891",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Sudanese Ful Medames",
+    "ja": "スーダン風フール・メダメス"
+  },
+  "origin": {
+    "country": "SDN",
+    "region": "Sudan"
+  },
+  "updatedAt": "2026-11-05T01:21:07.077297+00:00",
+  "description": {
+    "en": "Ful Medames is a popular Sudanese breakfast dish made from slowly cooked fava beans. It is usually served with oil, tomatoes, onions, and bread.",
+    "ja": "フール・メダメスは、じっくり煮たそら豆を使ったスーダンで人気の朝食料理です。油、トマト、玉ねぎ、パンなどと一緒に食べます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Fava beans, tomatoes, onion, garlic, lemon juice, olive oil, salt, cumin, and bread.",
+      "ja": "そら豆、トマト、玉ねぎ、にんにく、レモン汁、オリーブオイル、塩、クミン、パン。"
+    },
+    "preparation": {
+      "en": "Cook the fava beans until soft. Mash them lightly and mix with garlic, salt, and cumin. Add chopped tomatoes, onion, lemon juice, and olive oil. Serve warm with bread.",
+      "ja": "そら豆を柔らかくなるまで煮ます。軽くつぶし、にんにく、塩、クミンを混ぜます。刻んだトマト、玉ねぎ、レモン汁、オリーブオイルを加え、温かいうちにパンと一緒に食べます。"
+    }
+  },
+  "image": "Pictures/Sudanese Ful Medames.jpg"
+}

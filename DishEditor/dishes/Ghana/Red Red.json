@@ -1,0 +1,28 @@
+{
+  "id": "a1c2e3f4-5678-4abc-9def-123456789005",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Red Red",
+    "ja": "レッドレッド"
+  },
+  "origin": {
+    "country": "GHA",
+    "region": "Ghana"
+  },
+  "updatedAt": "2026-11-05T01:46:00.905395+00:00",
+  "description": {
+    "en": "Red Red is a well-known Ghanaian bean stew made with black-eyed peas or cowpeas, tomato, onion, and palm oil. It is commonly served with fried ripe plantain.",
+    "ja": "レッドレッドは、黒目豆またはササゲ、トマト、玉ねぎ、パーム油で作るガーナの有名な豆の煮込み料理です。揚げた熟したプランテンを添えて食べることが多いです。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Black-eyed peas or cowpeas, palm oil, tomatoes, onions, tomato paste, pepper, garlic, salt, and ripe plantains.",
+      "ja": "黒目豆またはササゲ、パーム油、トマト、玉ねぎ、トマトペースト、唐辛子、にんにく、塩、熟したプランテン。"
+    },
+    "preparation": {
+      "en": "Boil the beans until tender. Heat palm oil and fry the onions, tomatoes, tomato paste, garlic, and pepper to make a thick sauce. Add the cooked beans and simmer until the flavors combine. Slice and fry the ripe plantains separately, then serve together.",
+      "ja": "豆を柔らかくなるまでゆでます。パーム油を熱し、玉ねぎ、トマト、トマトペースト、にんにく、唐辛子を炒めて濃いソースを作ります。ゆでた豆を加え、味がなじむまで煮込みます。熟したプランテンを切って別に揚げ、一緒に盛り付けます。"
+    }
+  },
+  "image": "Pictures/Red Red.jpg"
+}

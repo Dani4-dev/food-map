@@ -1,0 +1,28 @@
+{
+  "id": "d3e4f5a6-7890-4abc-9def-423456789006",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Iraqi Kubba",
+    "ja": "イラク風クッバ"
+  },
+  "origin": {
+    "country": "IRQ",
+    "region": "Iraq"
+  },
+  "updatedAt": "2026-11-05T04:57:14.416355+00:00",
+  "description": {
+    "en": "Iraqi Kubba is a traditional dumpling made with a shell of bulgur wheat or rice and a filling of minced meat, onions, and spices. It can be shaped into balls or oval forms and is commonly fried or cooked in soup.",
+    "ja": "イラク風クッバは、ブルグル小麦または米で作った皮に、ひき肉、玉ねぎ、スパイスの具を包む伝統料理です。丸形や楕円形に整え、油で揚げたり、スープで煮たりします。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Fine bulgur wheat or rice, minced lamb or beef, onions, parsley, allspice, black pepper, salt, and vegetable oil.",
+      "ja": "細かいブルグル小麦または米、羊肉または牛肉のひき肉、玉ねぎ、パセリ、オールスパイス、黒こしょう、塩、植物油。"
+    },
+    "preparation": {
+      "en": "Prepare the shell by soaking bulgur or cooking and mashing rice, depending on the style. Fry the minced meat with chopped onions and spices for the filling. Take a portion of the shell mixture, flatten it, add the meat filling, and seal it into an oval or round shape. Deep-fry until golden or cook in a suitable broth.",
+      "ja": "種類に応じて、ブルグルを水に浸すか、米を炊いてつぶし、皮の生地を作ります。ひき肉を刻んだ玉ねぎやスパイスと一緒に炒めて具を作ります。皮の生地を平らにし、肉の具を入れて閉じ、楕円形または丸形に整えます。きつね色になるまで油で揚げるか、適したスープで煮ます。"
+    }
+  },
+  "image": "Pictures/Iraqi Kubba.jpg"
+}

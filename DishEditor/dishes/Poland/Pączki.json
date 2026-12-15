@@ -1,0 +1,28 @@
+{
+  "id": "c2d3e4f5-6789-4abc-9def-323456789006",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Paczki",
+    "ja": "ポンチキ"
+  },
+  "origin": {
+    "country": "POL",
+    "region": "Poland"
+  },
+  "updatedAt": "2026-11-05T02:40:46.421324+00:00",
+  "description": {
+    "en": "Pączki are traditional Polish filled doughnuts made from rich yeast dough. They are commonly filled with rose petal jam or fruit preserves, deep-fried, and covered with powdered sugar or icing.",
+    "ja": "ポンチキは、バターや卵を使ったイースト生地で作るポーランドの伝統的なドーナツです。バラの花びらのジャムやフルーツジャムを詰め、油で揚げて、粉砂糖やアイシングをかけます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Wheat flour, yeast, warm milk, eggs, sugar, butter, salt, rose petal jam or fruit jam, vegetable oil for frying, and powdered sugar.",
+      "ja": "小麦粉、イースト、温かい牛乳、卵、砂糖、バター、塩、バラの花びらのジャムまたはフルーツジャム、揚げ油、粉砂糖。"
+    },
+    "preparation": {
+      "en": "Mix warm milk, yeast, and a little sugar. Add flour, eggs, butter, remaining sugar, and salt, then knead into a soft dough. Let it rise until doubled in size. Shape into rounds, add jam filling, and seal. Let them rise again, then deep-fry until golden on both sides. Drain and dust with powdered sugar.",
+      "ja": "温かい牛乳、イースト、少量の砂糖を混ぜます。小麦粉、卵、バター、残りの砂糖、塩を加え、柔らかい生地になるまでこねます。生地が約2倍に膨らむまで発酵させます。丸く形を作り、ジャムを入れて閉じます。もう一度発酵させ、両面がきつね色になるまで油で揚げます。油を切り、粉砂糖をかけます。"
+    }
+  },
+  "image": "Pictures/Paczki.jpg"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "4d75e0f2-9ab6-4184-c253-6e1f8a0b4379",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Dizi (Abgoosht)",
+    "ja": "ディーズィー（アーブグーシュト）"
+  },
+  "origin": {
+    "country": "IRN",
+    "region": "Iran"
+  },
+  "updatedAt": "2026-10-29T02:21:20.603920+00:00",
+  "description": {
+    "en": "Dizi, also called Abgoosht, is a traditional Iranian meat and bean stew. Lamb, chickpeas, white beans, potatoes, and tomatoes are slowly cooked together and traditionally served in a special pot.",
+    "ja": "ディーズィーは、アーブグーシュトとも呼ばれるイランの伝統的な肉と豆の煮込み料理です。羊肉、ひよこ豆、白いんげん豆、ジャガイモ、トマトなどをじっくり煮込み、伝統的には専用の器で提供します。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Lamb, chickpeas, white beans, potatoes, tomatoes, onion, turmeric, dried lime, salt, and pepper.",
+      "ja": "羊肉、ひよこ豆、白いんげん豆、ジャガイモ、トマト、玉ねぎ、ターメリック、乾燥ライム、塩、こしょう。"
+    },
+    "preparation": {
+      "en": "Place the lamb, beans, onion, tomatoes, spices, and water in a pot. Simmer slowly until everything is tender. Add potatoes and continue cooking. Traditionally, the broth is served separately and the remaining ingredients are mashed and eaten with bread.",
+      "ja": "鍋に羊肉、豆、玉ねぎ、トマト、香辛料、水を入れ、柔らかくなるまでじっくり煮込みます。ジャガイモを加えてさらに煮ます。伝統的には、スープを先に取り分け、残りの具材をつぶしてパンと一緒に食べます。"
+    }
+  },
+  "image": "Pictures/Dizi (Abgoosht).jpg"
+}

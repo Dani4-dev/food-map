@@ -1,0 +1,28 @@
+{
+  "id": "2f657089-ab12-4cd4-f567-8d9e0f1a2346",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Sudanese Bamia",
+    "ja": "スーダン風バミア"
+  },
+  "origin": {
+    "country": "SDN",
+    "region": "Sudan"
+  },
+  "updatedAt": "2026-11-05T01:20:42.633703+00:00",
+  "description": {
+    "en": "Bamia is an okra stew commonly enjoyed in Sudan. It is prepared with fresh okra, tomatoes, and sometimes beef or lamb, and is usually served with rice or bread.",
+    "ja": "バミアは、スーダンでよく食べられるオクラの煮込み料理です。新鮮なオクラ、トマト、ときには牛肉や羊肉を使い、ご飯やパンと一緒に食べます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Fresh okra, tomatoes, beef or lamb (optional), onion, garlic, tomato paste, oil, salt, and spices.",
+      "ja": "新鮮なオクラ、トマト、牛肉または羊肉（お好みで）、玉ねぎ、にんにく、トマトペースト、油、塩、香辛料。"
+    },
+    "preparation": {
+      "en": "Fry the onion and garlic in oil. Add tomatoes and tomato paste, then add the okra and meat if using. Season with salt and spices, add water, and simmer until the okra and meat are tender. Serve with rice or bread.",
+      "ja": "油で玉ねぎとにんにくを炒めます。トマトとトマトペーストを加え、オクラと肉を使う場合は肉も加えます。塩と香辛料で味を付け、水を加えてオクラと肉が柔らかくなるまで煮込みます。ご飯やパンと一緒に食べます。"
+    }
+  },
+  "image": "Pictures/Sudanese Bamia.jpg"
+}

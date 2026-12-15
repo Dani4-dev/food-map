@@ -1,0 +1,28 @@
+{
+  "id": "a81f2c64-7b35-4d90-9126-3e5a8f7c2041",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Turkish Kebab",
+    "ja": "トルコ風ケバブ"
+  },
+  "origin": {
+    "country": "TUR",
+    "region": "Anatolia"
+  },
+  "updatedAt": "2026-10-29T01:48:44.811193+00:00",
+  "description": {
+    "en": "Turkish kebab is a popular dish made with seasoned meat, usually lamb, beef, or chicken. The meat is grilled or roasted and often served with bread, vegetables, and sauces.",
+    "ja": "トルコのケバブは、羊肉、牛肉、鶏肉などに味付けをして焼く人気料理です。パンや野菜、ソースなどと一緒に食べます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Lamb, beef, or chicken, onion, garlic, paprika, cumin, black pepper, salt, and olive oil.",
+      "ja": "羊肉、牛肉、または鶏肉、玉ねぎ、にんにく、パプリカ、クミン、黒こしょう、塩、オリーブオイル。"
+    },
+    "preparation": {
+      "en": "Season the meat with onion, garlic, spices, salt, and olive oil. Grill or roast it until fully cooked. Serve with bread, vegetables, and sauce.",
+      "ja": "肉に玉ねぎ、にんにく、香辛料、塩、オリーブオイルで味を付けます。十分に火が通るまで焼き、パンや野菜、ソースと一緒に盛り付けます。"
+    }
+  },
+  "image": "Pictures/Turkish Kebab.jpg"
+}

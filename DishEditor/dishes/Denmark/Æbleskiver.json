@@ -1,0 +1,28 @@
+{
+  "id": "e4f5a6b7-8901-4abc-9def-523456789005",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Aebleskiver",
+    "ja": "エイブルスキーバー"
+  },
+  "origin": {
+    "country": "DNK",
+    "region": "Denmark"
+  },
+  "updatedAt": "2026-11-05T04:53:03.649424+00:00",
+  "description": {
+    "en": "Æbleskiver are traditional Danish round pancake balls, especially popular during the Christmas season. Despite their name meaning apple slices, modern versions are usually made from a light pancake batter and served with powdered sugar and jam.",
+    "ja": "エイブルスキーバーは、クリスマスの時期に特に人気のあるデンマークの丸いパンケーキです。名前にはリンゴのスライスという意味がありますが、現在は軽いパンケーキ生地で作られ、粉砂糖やジャムを添えて食べることが多いです。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Wheat flour, buttermilk, eggs, sugar, butter, baking powder, cardamom, and a little salt. Powdered sugar and jam for serving.",
+      "ja": "小麦粉、バターミルク、卵、砂糖、バター、ベーキングパウダー、カルダモン、少量の塩。仕上げ用の粉砂糖とジャム。"
+    },
+    "preparation": {
+      "en": "Mix flour, baking powder, sugar, cardamom, and salt. Add buttermilk, egg yolks, and melted butter. Beat the egg whites separately until fluffy and fold them into the batter. Cook small portions in a special round-holed pan, turning each ball until golden on all sides. Serve with powdered sugar and jam.",
+      "ja": "小麦粉、ベーキングパウダー、砂糖、カルダモン、塩を混ぜます。バターミルク、卵黄、溶かしバターを加えます。卵白を別に泡立て、生地に混ぜ込みます。専用の丸いくぼみのあるフライパンで少量ずつ焼き、転がしながら全体がきつね色になるまで火を通します。粉砂糖とジャムを添えて食べます。"
+    }
+  },
+  "image": "Pictures/Aebleskiver.jpg"
+}

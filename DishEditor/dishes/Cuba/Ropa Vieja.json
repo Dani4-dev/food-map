@@ -1,0 +1,28 @@
+{
+  "id": "a1b2c3d4-1001-4abc-9def-623456789001",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Ropa Vieja",
+    "ja": "ロパ・ビエハ"
+  },
+  "origin": {
+    "country": "CUB",
+    "region": "Cuba",
+    "city": ""
+  },
+  "description": {
+    "en": "Ropa Vieja is a famous Cuban dish made with shredded beef slowly cooked in a tomato-based sauce with peppers, onions, and garlic.",
+    "ja": "ロパ・ビエハは、牛肉を細かく裂き、トマトソース、ピーマン、玉ねぎ、ニンニクと一緒にじっくり煮込んだキューバの有名な料理です。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Beef flank or skirt steak, tomatoes, green bell peppers, onions, garlic, olive oil, cumin, oregano, salt, and black pepper.",
+      "ja": "牛肉（フランクまたはスカートステーキ）、トマト、緑のピーマン、玉ねぎ、ニンニク、オリーブオイル、クミン、オレガノ、塩、黒こしょう。"
+    },
+    "preparation": {
+      "en": "Cook the beef until tender, then shred it into thin strips. Sauté onions, peppers, and garlic in olive oil. Add tomatoes and seasonings, then mix in the shredded beef. Simmer until the meat absorbs the sauce.",
+      "ja": "牛肉を柔らかくなるまで煮て、細く裂きます。オリーブオイルで玉ねぎ、ピーマン、ニンニクを炒めます。トマトと調味料を加え、裂いた牛肉を混ぜます。肉にソースがよく染み込むまで煮込みます。"
+    }
+  },
+  "image": "Pictures/Ropa Vieja.jpeg"
+}

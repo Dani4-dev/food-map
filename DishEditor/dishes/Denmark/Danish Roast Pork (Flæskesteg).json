@@ -1,0 +1,28 @@
+{
+  "id": "e4f5a6b7-8901-4abc-9def-523456789004",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Flaeskesteg",
+    "ja": "フレスケスタイ"
+  },
+  "origin": {
+    "country": "DNK",
+    "region": "Denmark"
+  },
+  "updatedAt": "2026-11-05T04:53:49.384898+00:00",
+  "description": {
+    "en": "Flæskesteg is a traditional Danish roast pork dish, usually prepared with pork loin or pork belly with the skin left on. It is famous for its crisp crackling skin and is often served at Christmas.",
+    "ja": "フレスケスタイは、皮付きの豚ロース肉や豚バラ肉を使ったデンマークの伝統的なローストポークです。皮がパリパリに焼き上がるのが特徴で、クリスマスにもよく食べられます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Pork roast with skin, coarse salt, bay leaves, potatoes, and black pepper.",
+      "ja": "皮付きの豚肉、粗塩、ローリエ、じゃがいも、黒こしょう。"
+    },
+    "preparation": {
+      "en": "Score the pork skin into thin strips without cutting deeply into the meat. Rub salt into the cuts and place bay leaves between some of them. Roast until the meat is cooked and the skin becomes golden and crisp. Rest before slicing and serve with potatoes and gravy.",
+      "ja": "豚肉の皮に、肉まで深く切らないように細い切れ目を入れます。切れ目に塩をすり込み、いくつかの間にローリエを挟みます。肉に火が通り、皮がきつね色でカリカリになるまでオーブンで焼きます。少し休ませてから切り分け、じゃがいもやグレービーソースを添えます。"
+    }
+  },
+  "image": "Pictures/Flaeskesteg.jpg"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "b92e3d75-8c46-4ea1-a237-4f6b9a8d3152",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Turkish Baklava",
+    "ja": "トルコ風バクラヴァ"
+  },
+  "origin": {
+    "country": "TUR",
+    "region": "Gaziantep",
+    "city": "Gaziantep"
+  },
+  "updatedAt": "2026-10-29T01:50:11.261524+00:00",
+  "description": {
+    "en": "Baklava is a famous Turkish dessert made with thin layers of pastry, chopped pistachios or other nuts, and sweet syrup. Gaziantep is especially well known for its pistachio baklava.",
+    "ja": "バクラヴァは、薄い生地を何層にも重ね、ピスタチオなどのナッツと甘いシロップを使って作る有名なトルコのデザートです。ガズィアンテプは特にピスタチオのバクラヴァで知られています。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Thin filo pastry, pistachios or walnuts, butter, sugar, water, and lemon juice.",
+      "ja": "薄いフィロ生地、ピスタチオまたはくるみ、バター、砂糖、水、レモン汁。"
+    },
+    "preparation": {
+      "en": "Layer the pastry sheets with melted butter and chopped nuts. Bake until golden, then pour cooled sugar syrup over the hot pastry.",
+      "ja": "薄い生地に溶かしバターを塗り、刻んだナッツと交互に重ねます。きつね色になるまで焼き、熱い生地に冷ました砂糖シロップをかけます。"
+    }
+  },
+  "image": "Pictures/Turkish Baklava.jpg"
+}

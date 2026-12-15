@@ -1,0 +1,28 @@
+{
+  "id": "0d435e67-8f90-4ab2-d345-6b7c8d9e0124",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Sudanese Shaiyah",
+    "ja": "スーダン風シャイヤ"
+  },
+  "origin": {
+    "country": "SDN",
+    "region": "Sudan"
+  },
+  "updatedAt": "2026-11-05T01:23:01.393349+00:00",
+  "description": {
+    "en": "Shaiyah is a popular Sudanese meat dish made with small pieces of lamb or beef. The meat is fried with onions and spices until browned and flavorful.",
+    "ja": "シャイヤは、羊肉や牛肉を小さく切って作るスーダンで人気の肉料理です。玉ねぎや香辛料と一緒に、焼き色が付くまで炒めます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Lamb or beef, onion, garlic, oil, black pepper, cumin, salt, and chili pepper.",
+      "ja": "羊肉または牛肉、玉ねぎ、にんにく、油、黒こしょう、クミン、塩、唐辛子。"
+    },
+    "preparation": {
+      "en": "Cut the meat into small pieces. Heat oil in a pan and fry the meat with onion and garlic. Add the spices and salt, then cook until the meat is browned and tender.",
+      "ja": "肉を小さく切ります。フライパンに油を熱し、玉ねぎとにんにくと一緒に肉を炒めます。香辛料と塩を加え、肉に焼き色が付き、柔らかくなるまで調理します。"
+    }
+  },
+  "image": "Pictures/Sudanese Shaiyah.webp"
+}

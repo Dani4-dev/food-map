@@ -1,0 +1,28 @@
+{
+  "id": "e4f5a6b7-8901-4abc-9def-523456789002",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Frikadeller",
+    "ja": "フリカデラー"
+  },
+  "origin": {
+    "country": "DNK",
+    "region": "Denmark"
+  },
+  "updatedAt": "2026-11-05T04:54:11.315512+00:00",
+  "description": {
+    "en": "Frikadeller are traditional Danish pan-fried meatballs, usually made with minced pork or a mixture of pork and veal. They are commonly served with potatoes, gravy, and pickled vegetables.",
+    "ja": "フリカデラーは、豚ひき肉、または豚肉と仔牛肉のひき肉を使って作るデンマークの伝統的な焼きミートボールです。じゃがいも、グレービーソース、漬物などを添えて食べます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Minced pork, or minced pork and veal, onion, egg, flour, milk, salt, black pepper, and butter for frying.",
+      "ja": "豚ひき肉、または豚肉と仔牛肉のひき肉、玉ねぎ、卵、小麦粉、牛乳、塩、黒こしょう、焼くためのバター。"
+    },
+    "preparation": {
+      "en": "Mix the minced meat with finely chopped onion, egg, flour, milk, salt, and pepper. Let the mixture rest briefly. Shape it into oval patties using a spoon. Fry in butter over medium heat, turning until both sides are browned and the meat is fully cooked.",
+      "ja": "ひき肉に細かく刻んだ玉ねぎ、卵、小麦粉、牛乳、塩、こしょうを混ぜます。少し休ませます。スプーンを使って楕円形に整えます。中火でバターを熱し、両面に焼き色がつき、中まで火が通るまで返しながら焼きます。"
+    }
+  },
+  "image": "Pictures/Frikadeller.jpg"
+}

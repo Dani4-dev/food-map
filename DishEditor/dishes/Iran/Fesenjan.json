@@ -1,0 +1,28 @@
+{
+  "id": "3c64d9e1-8fa5-4073-b142-5d0e7f9a3268",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Fesenjan",
+    "ja": "フェセンジャーン"
+  },
+  "origin": {
+    "country": "IRN",
+    "region": "Gilan"
+  },
+  "updatedAt": "2026-10-29T02:13:25.384717+00:00",
+  "description": {
+    "en": "Fesenjan is a rich Iranian stew made with ground walnuts and pomegranate molasses. It is often prepared with chicken or duck and has a distinctive sweet-and-sour flavor.",
+    "ja": "フェセンジャーンは、すりつぶしたクルミとザクロの濃縮シロップを使った、イランの濃厚な煮込み料理です。鶏肉や鴨肉を使うことが多く、甘酸っぱい味が特徴です。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Chicken or duck, ground walnuts, pomegranate molasses, onion, water or stock, oil, and salt.",
+      "ja": "鶏肉または鴨肉、すりつぶしたクルミ、ザクロの濃縮シロップ、玉ねぎ、水またはスープ、油、塩。"
+    },
+    "preparation": {
+      "en": "Cook chopped onion in oil and brown the meat. Add ground walnuts, pomegranate molasses, and water or stock. Simmer slowly until the sauce thickens and the meat becomes tender. Serve with rice.",
+      "ja": "油で刻んだ玉ねぎを炒め、肉に焼き色を付けます。クルミ、ザクロの濃縮シロップ、水またはスープを加えます。ソースにとろみが付き、肉が柔らかくなるまで弱火で煮込み、ご飯と一緒に食べます。"
+    }
+  },
+  "image": "Pictures/Fesenjan.jpg"
+}

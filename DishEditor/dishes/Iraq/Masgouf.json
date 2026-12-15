@@ -1,0 +1,29 @@
+{
+  "id": "d3e4f5a6-7890-4abc-9def-423456789001",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Masgouf",
+    "ja": "マスグーフ"
+  },
+  "origin": {
+    "country": "IRQ",
+    "region": "Mesopotamia",
+    "city": "Baghdad"
+  },
+  "updatedAt": "2026-11-05T04:58:16.534722+00:00",
+  "description": {
+    "en": "Masgouf is a famous Iraqi dish made with whole freshwater carp. The fish is split open, seasoned, and slowly grilled over an open wood fire, traditionally served with lemon and vegetables.",
+    "ja": "マスグーフは、淡水のコイを使ったイラクの有名な料理です。魚を開いて味付けし、伝統的に薪の火でじっくり焼きます。レモンや野菜を添えて食べます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Whole freshwater carp, olive oil, salt, black pepper, lemon juice, garlic, and onions.",
+      "ja": "淡水のコイ、オリーブオイル、塩、黒こしょう、レモン汁、にんにく、玉ねぎ。"
+    },
+    "preparation": {
+      "en": "Clean and split the carp open lengthwise. Season it with salt, pepper, garlic, lemon juice, and olive oil. Place the fish near an open wood fire and grill slowly, turning as needed, until the flesh is cooked and the outside is lightly browned. Serve with lemon and vegetables.",
+      "ja": "コイをきれいに洗い、縦に開きます。塩、こしょう、にんにく、レモン汁、オリーブオイルで味付けします。薪の火の近くに置いて、必要に応じて返しながら、身に火が通り表面に焼き色がつくまでじっくり焼きます。レモンや野菜を添えて食べます。"
+    }
+  },
+  "image": "Pictures/Masgouf.jpg"
+}

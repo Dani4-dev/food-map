@@ -1,0 +1,28 @@
+{
+  "id": "b2c3d4e5-2002-4abc-9def-723456789002",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Lomo Saltado",
+    "ja": "ロモ・サルタード"
+  },
+  "origin": {
+    "country": "PER",
+    "region": "Peru",
+    "city": ""
+  },
+  "description": {
+    "en": "Lomo Saltado is a popular Peruvian stir-fry influenced by Chinese cooking. It combines beef, onions, tomatoes, and chili peppers with soy sauce and vinegar. It is usually served with rice and French fries.",
+    "ja": "ロモ・サルタードは、中国料理の影響を受けたペルーの人気炒め料理です。牛肉、玉ねぎ、トマト、唐辛子をしょうゆと酢で炒めます。ご飯とフライドポテトを添えて食べるのが一般的です。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Beef sirloin, red onion, tomatoes, aji amarillo chili pepper, garlic, soy sauce, vinegar, cilantro, oil, rice, and potatoes.",
+      "ja": "牛サーロイン、赤玉ねぎ、トマト、アヒ・アマリージョという唐辛子、ニンニク、しょうゆ、酢、コリアンダー、油、米、じゃがいも。"
+    },
+    "preparation": {
+      "en": "Cut the beef into strips and season it. Stir-fry the beef quickly over high heat. Add sliced onions, tomatoes, chili pepper, and garlic. Pour in soy sauce and vinegar, then toss everything together. Serve with cooked rice and French fries.",
+      "ja": "牛肉を細長く切り、下味をつけます。強火で牛肉を手早く炒めます。薄切りの玉ねぎ、トマト、唐辛子、ニンニクを加えます。しょうゆと酢を入れて全体を混ぜます。炊いたご飯とフライドポテトを添えて出します。"
+    }
+  },
+  "image": "Pictures/Lomo Saltado.jpeg"
+}

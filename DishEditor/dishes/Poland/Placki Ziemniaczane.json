@@ -1,0 +1,28 @@
+{
+  "id": "c2d3e4f5-6789-4abc-9def-323456789005",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Placki Ziemniaczane",
+    "ja": "プラツキ・ジェムニャチャネ"
+  },
+  "origin": {
+    "country": "POL",
+    "region": "Poland"
+  },
+  "updatedAt": "2026-11-05T02:43:37.333502+00:00",
+  "description": {
+    "en": "Placki ziemniaczane are traditional Polish potato pancakes made from grated raw potatoes, onion, egg, and flour. They are pan-fried until golden and crisp.",
+    "ja": "プラツキ・ジェムニャチャネは、生のじゃがいもをすりおろし、玉ねぎ、卵、小麦粉と混ぜて作るポーランドの伝統的なパンケーキです。きつね色でカリッとするまで焼きます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Raw potatoes, onion, egg, wheat flour, salt, black pepper, and vegetable oil.",
+      "ja": "生のじゃがいも、玉ねぎ、卵、小麦粉、塩、黒こしょう、植物油。"
+    },
+    "preparation": {
+      "en": "Peel and finely grate the potatoes and onion. Drain excess liquid, then mix with egg, flour, salt, and pepper. Heat oil in a frying pan. Spoon the mixture into small flat pancakes and fry both sides until golden brown and crisp. Serve warm.",
+      "ja": "じゃがいもと玉ねぎの皮をむき、細かくすりおろします。余分な水分を切り、卵、小麦粉、塩、こしょうを混ぜます。フライパンに油を熱し、生地を小さく平らに広げます。両面がきつね色でカリッとするまで焼き、温かいうちに出します。"
+    }
+  },
+  "image": "Pictures/Placki Ziemniaczane.jpg"
+}

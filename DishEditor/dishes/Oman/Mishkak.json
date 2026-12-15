@@ -1,0 +1,27 @@
+{
+  "id": "c76f3eb9-802a-4345-f67b-0c3d7e2a8496",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Mishkak",
+    "ja": "ミシュカーク"
+  },
+  "origin": {
+    "country": "OMN"
+  },
+  "updatedAt": "2026-10-29T01:53:02.423262+00:00",
+  "description": {
+    "en": "Mishkak is a popular Omani street food made with marinated meat grilled on skewers. It is seasoned with spices and often served with a tangy sauce.",
+    "ja": "ミシュカークは、味付けした肉を串に刺して焼く、オマーンで人気のストリートフードです。香辛料で味をつけ、酸味のあるソースと一緒に食べることがあります。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Beef or lamb, garlic, ginger, vinegar or lemon juice, cumin, coriander, chili powder, salt, and oil.",
+      "ja": "牛肉または羊肉、にんにく、しょうが、酢またはレモン汁、クミン、コリアンダー、チリパウダー、塩、油。"
+    },
+    "preparation": {
+      "en": "Cut the meat into small cubes. Mix with garlic, ginger, vinegar or lemon juice, spices, salt, and oil. Marinate, thread onto skewers, and grill until fully cooked.",
+      "ja": "肉を小さな角切りにします。にんにく、しょうが、酢またはレモン汁、香辛料、塩、油を混ぜて肉に絡めます。しばらく漬け込み、串に刺して中まで火が通るように焼きます。"
+    }
+  },
+  "image": "Pictures/Mishkak.jpg"
+}

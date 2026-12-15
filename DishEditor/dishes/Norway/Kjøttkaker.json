@@ -1,0 +1,28 @@
+{
+  "id": "4b82d3e5-6f97-4a01-b234-8c9d0e1f2345",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Kjottkaker",
+    "ja": "ショットカーケル"
+  },
+  "origin": {
+    "country": "NOR",
+    "region": "Norway"
+  },
+  "updatedAt": "2026-11-05T01:37:04.203153+00:00",
+  "description": {
+    "en": "Kjøttkaker are traditional Norwegian meatballs made from minced meat and spices. They are commonly served with brown gravy, boiled potatoes, and vegetables.",
+    "ja": "ショットカーケルは、ひき肉と香辛料で作るノルウェーの伝統的なミートボールです。ブラウングレービーソース、ゆでたジャガイモ、野菜などと一緒に食べます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Minced beef, milk, potato starch or flour, onion, salt, black pepper, and butter.",
+      "ja": "牛ひき肉、牛乳、片栗粉または小麦粉、玉ねぎ、塩、黒こしょう、バター。"
+    },
+    "preparation": {
+      "en": "Mix the minced meat with milk, starch, onion, salt, and pepper. Shape the mixture into large meatballs. Fry them in butter until browned and cooked through. Serve with gravy and potatoes.",
+      "ja": "牛ひき肉に牛乳、片栗粉、玉ねぎ、塩、こしょうを混ぜます。大きな丸い形に整えます。バターで焼き色が付き、中まで火が通るまで焼きます。ソースやジャガイモと一緒に盛り付けます。"
+    }
+  },
+  "image": "Pictures/Kjottkaker.jpg"
+}

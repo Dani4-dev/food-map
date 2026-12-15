@@ -1,0 +1,28 @@
+{
+  "id": "7e15a6b8-9c20-4d34-e567-1f2a3b4c5678",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Fiskegrateng",
+    "ja": "フィスケグラタン"
+  },
+  "origin": {
+    "country": "NOR",
+    "region": "Norway"
+  },
+  "updatedAt": "2026-11-05T01:36:19.844035+00:00",
+  "description": {
+    "en": "Fiskegrateng is a popular Norwegian baked fish casserole. It is made with white fish, macaroni, creamy sauce, and breadcrumbs, then baked until golden.",
+    "ja": "フィスケグラタンは、ノルウェーで人気の魚のオーブン料理です。白身魚、マカロニ、クリームソース、パン粉などを使い、表面がきつね色になるまで焼きます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "White fish, macaroni, milk, butter, flour, eggs, breadcrumbs, salt, and black pepper.",
+      "ja": "白身魚、マカロニ、牛乳、バター、小麦粉、卵、パン粉、塩、黒こしょう。"
+    },
+    "preparation": {
+      "en": "Cook the fish and macaroni. Prepare a creamy white sauce with butter, flour, and milk. Mix the fish and macaroni with the sauce and eggs. Place in a baking dish, sprinkle breadcrumbs on top, and bake until golden.",
+      "ja": "魚とマカロニを加熱します。バター、小麦粉、牛乳でクリームソースを作ります。魚とマカロニをソース、卵と混ぜます。耐熱皿に入れてパン粉をかけ、きつね色になるまでオーブンで焼きます。"
+    }
+  },
+  "image": "Pictures/Fiskegrateng.jpg"
+}

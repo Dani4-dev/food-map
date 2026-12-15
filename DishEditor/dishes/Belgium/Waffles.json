@@ -1,0 +1,28 @@
+{
+  "id": "b1e2c3d4-5678-4abc-9def-223456789001",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Belgian Waffles",
+    "ja": "ベルギーワッフル"
+  },
+  "origin": {
+    "country": "BEL",
+    "region": "Belgium"
+  },
+  "updatedAt": "2026-11-05T02:44:10.030633+00:00",
+  "description": {
+    "en": "Belgian waffles are famous for their deep square pockets and crisp outside. Brussels-style waffles are light and airy, while Liège-style waffles are richer and contain pearl sugar that caramelizes when cooked.",
+    "ja": "ベルギーワッフルは、深い四角いくぼみと外側のサクサクした食感で有名です。ブリュッセル風は軽くてふんわりしており、リエージュ風はパールシュガーが入っていて、焼くと砂糖がキャラメル状になります。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Wheat flour, eggs, milk, butter, sugar, yeast or baking powder, and a little salt. Pearl sugar is used for Liège-style waffles.",
+      "ja": "小麦粉、卵、牛乳、バター、砂糖、イーストまたはベーキングパウダー、少量の塩。リエージュ風にはパールシュガーを使います。"
+    },
+    "preparation": {
+      "en": "Mix the flour, eggs, milk, melted butter, sugar, salt, and yeast or baking powder into a batter. For Liège-style waffles, mix pearl sugar into the dough. Pour or place the mixture into a preheated waffle iron and cook until golden and crisp.",
+      "ja": "小麦粉、卵、牛乳、溶かしバター、砂糖、塩、イーストまたはベーキングパウダーを混ぜて生地を作ります。リエージュ風の場合はパールシュガーを生地に混ぜます。温めたワッフルメーカーに生地を入れ、きつね色でカリッとするまで焼きます。"
+    }
+  },
+  "image": "Pictures/Belgian Waffles.jpg"
+}

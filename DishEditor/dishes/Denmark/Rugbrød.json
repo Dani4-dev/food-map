@@ -1,0 +1,28 @@
+{
+  "id": "e4f5a6b7-8901-4abc-9def-523456789006",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Rugbrod",
+    "ja": "ルブロ"
+  },
+  "origin": {
+    "country": "DNK",
+    "region": "Denmark"
+  },
+  "updatedAt": "2026-11-05T04:54:56.076439+00:00",
+  "description": {
+    "en": "Rugbrød is a traditional Danish dense, dark rye bread made with rye flour, whole rye grains, water, and sourdough. It is a staple food commonly used as the base for smørrebrød.",
+    "ja": "ルブロは、ライ麦粉、ライ麦の粒、水、サワードウを使って作る、デンマークの伝統的な濃い色のずっしりしたライ麦パンです。スモーブローの土台としてよく使われます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Rye flour, whole rye kernels, sourdough starter, water, salt, and sunflower or pumpkin seeds.",
+      "ja": "ライ麦粉、丸ごとのライ麦粒、サワードウ種、水、塩、ひまわりの種またはかぼちゃの種。"
+    },
+    "preparation": {
+      "en": "Soak the whole rye kernels in water until softened. Mix them with rye flour, sourdough starter, water, salt, and seeds. Place the thick dough in a loaf pan and let it ferment until risen. Bake slowly until the bread is firm and cooked through. Cool completely before slicing.",
+      "ja": "ライ麦の粒を水に浸して柔らかくします。ライ麦粉、サワードウ種、水、塩、種と混ぜます。型に入れ、生地が発酵して膨らむまで置きます。パンの中まで火が通り、しっかりするまでゆっくり焼きます。完全に冷ましてから切ります。"
+    }
+  },
+  "image": "Pictures/Rugbrod.jpg"
+}

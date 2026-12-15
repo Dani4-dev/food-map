@@ -1,0 +1,28 @@
+{
+  "id": "a1c2e3f4-5678-4abc-9def-123456789003",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Banku",
+    "ja": "バンクー"
+  },
+  "origin": {
+    "country": "GHA",
+    "region": "Southern Ghana"
+  },
+  "updatedAt": "2026-11-05T01:47:38.162104+00:00",
+  "description": {
+    "en": "Banku is a popular Ghanaian staple made from fermented corn dough and cassava dough. It is cooked into a smooth, soft and slightly sour dough ball, often served with soup or pepper sauce.",
+    "ja": "バンクーは、発酵させたトウモロコシの生地とキャッサバの生地から作るガーナの主食です。なめらかで柔らかく、少し酸味のある生地に仕上げ、スープや唐辛子のソースと一緒に食べます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Fermented corn dough, fermented cassava dough, water, and salt.",
+      "ja": "発酵させたトウモロコシの生地、発酵させたキャッサバの生地、水、塩。"
+    },
+    "preparation": {
+      "en": "Mix the corn dough and cassava dough with water and salt in a pot. Cook over medium heat while stirring continuously with a wooden spoon until the mixture becomes smooth, thick, and stretchy. Shape into portions and serve warm.",
+      "ja": "鍋にトウモロコシの生地、キャッサバの生地、水、塩を入れて混ぜます。中火にかけ、木べらで絶えず混ぜながら、なめらかで粘りのある状態になるまで加熱します。食べやすい大きさに分け、温かいうちに出します。"
+    }
+  },
+  "image": "Pictures/Banku.jpg"
+}

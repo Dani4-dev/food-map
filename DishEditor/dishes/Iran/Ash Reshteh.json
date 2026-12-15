@@ -1,0 +1,28 @@
+{
+  "id": "6f970214-bc38-43a6-e475-803bac2d6591",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Ash Reshteh",
+    "ja": "アーシュ・レシュテ"
+  },
+  "origin": {
+    "country": "IRN",
+    "region": "Iran"
+  },
+  "updatedAt": "2026-10-29T02:12:58.157397+00:00",
+  "description": {
+    "en": "Ash Reshteh is a hearty Iranian noodle and legume soup made with beans, lentils, herbs, and thick noodles. It is often topped with kashk, fried onions, and mint oil.",
+    "ja": "アーシュ・レシュテは、豆、レンズ豆、ハーブ、太い麺を使った具だくさんのイランのスープです。カシュク、揚げ玉ねぎ、ミントオイルなどをトッピングすることがよくあります。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Reshteh noodles, chickpeas, kidney beans, lentils, parsley, cilantro, spinach, onion, dried mint, oil, and kashk or sour yogurt.",
+      "ja": "レシュテ麺、ひよこ豆、キドニービーンズ、レンズ豆、パセリ、コリアンダー、ほうれん草、玉ねぎ、乾燥ミント、油、カシュクまたは酸味のあるヨーグルト。"
+    },
+    "preparation": {
+      "en": "Cook the beans and lentils until tender. Add chopped herbs and simmer. Add the noodles and cook until soft. Serve topped with kashk or yogurt, fried onions, and mint oil.",
+      "ja": "豆とレンズ豆を柔らかくなるまで煮ます。刻んだハーブを加えてさらに煮込みます。麺を加え、柔らかくなるまで加熱します。カシュクまたはヨーグルト、揚げ玉ねぎ、ミントオイルをのせて盛り付けます。"
+    }
+  },
+  "image": "Pictures/Ash Reshteh.jpg"
+}

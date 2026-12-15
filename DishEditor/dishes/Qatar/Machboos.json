@@ -1,0 +1,28 @@
+{
+  "id": "763a4f21-8c95-4b62-a173-9d0e5f6c2841",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Qatari Machboos",
+    "ja": "カタール風マクブース"
+  },
+  "origin": {
+    "country": "QAT",
+    "city": "Doha"
+  },
+  "updatedAt": "2026-10-29T01:48:13.240540+00:00",
+  "description": {
+    "en": "A famous traditional Qatari dish made with spiced rice and chicken, lamb, or fish. It is known for its rich aroma and flavorful spices.",
+    "ja": "香辛料で味付けしたご飯と鶏肉、羊肉、または魚を使うカタールの伝統料理です。豊かな香りとスパイスの味が特徴です。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Rice, chicken or lamb, onion, garlic, tomatoes, cardamom, cinnamon, black pepper, salt, and oil.",
+      "ja": "米、鶏肉または羊肉、玉ねぎ、にんにく、トマト、カルダモン、シナモン、黒こしょう、塩、油。"
+    },
+    "preparation": {
+      "en": "Fry the onion and garlic in oil. Add the meat and spices, then add tomatoes and water. Cook until the meat is tender. Add rice and simmer until it absorbs the broth. Serve hot.",
+      "ja": "油で玉ねぎとにんにくを炒めます。肉と香辛料を加え、トマトと水を入れます。肉が柔らかくなるまで煮て、米を加えます。スープの味がしみ込むまで炊き、温かいうちに食べます。"
+    }
+  },
+  "image": "Pictures/Qatari Machboos.jpg"
+}

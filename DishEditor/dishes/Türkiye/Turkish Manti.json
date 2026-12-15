@@ -1,0 +1,29 @@
+{
+  "id": "e25b6a08-1f79-4bd4-a560-7c9e2d1a6485",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Turkish Manti",
+    "ja": "トルコのマントゥ"
+  },
+  "origin": {
+    "country": "TUR",
+    "region": "Central Anatolia",
+    "city": "Kayseri"
+  },
+  "updatedAt": "2026-10-29T01:49:27.908995+00:00",
+  "description": {
+    "en": "Manti is a traditional Turkish dish consisting of small dumplings filled with seasoned minced meat. It is commonly served with garlic yogurt and melted butter flavored with paprika.",
+    "ja": "マントゥは、味付けしたひき肉を小さな生地で包んだトルコの伝統料理です。にんにく入りヨーグルトや、パプリカ風味の溶かしバターをかけて食べます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Flour, egg, water, minced beef or lamb, onion, salt, black pepper, yogurt, garlic, and butter.",
+      "ja": "小麦粉、卵、水、牛または羊のひき肉、玉ねぎ、塩、黒こしょう、ヨーグルト、にんにく、バター。"
+    },
+    "preparation": {
+      "en": "Make a dough and roll it thinly. Cut it into small squares, fill each with seasoned minced meat, and fold into dumplings. Boil until cooked and serve with garlic yogurt and melted butter.",
+      "ja": "生地を作って薄く伸ばし、小さな四角に切ります。味付けしたひき肉を包んで小さな餃子の形にし、ゆでます。にんにく入りヨーグルトと溶かしバターをかけて盛り付けます。"
+    }
+  },
+  "image": "Pictures/Turkish Manti.jpg"
+}

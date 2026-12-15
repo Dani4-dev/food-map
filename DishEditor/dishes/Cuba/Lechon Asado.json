@@ -1,0 +1,28 @@
+{
+  "id": "a1b2c3d4-1003-4abc-9def-623456789003",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Lechon Asado",
+    "ja": "レチョン・アサード"
+  },
+  "origin": {
+    "country": "CUB",
+    "region": "Cuba",
+    "city": ""
+  },
+  "description": {
+    "en": "Lechon Asado is a traditional Cuban roasted pork dish. The pork is marinated with garlic, citrus juice, oregano, and other seasonings before being slowly roasted until tender.",
+    "ja": "レチョン・アサードは、キューバの伝統的な豚肉のロースト料理です。豚肉をニンニク、柑橘類の果汁、オレガノなどで漬け込み、柔らかくなるまでじっくり焼きます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Pork shoulder or pork leg, garlic, sour orange juice, lime juice, oregano, cumin, salt, and black pepper.",
+      "ja": "豚肩肉または豚もも肉、ニンニク、ビターオレンジ果汁、ライム果汁、オレガノ、クミン、塩、黒こしょう。"
+    },
+    "preparation": {
+      "en": "Make a marinade with crushed garlic, citrus juice, oregano, cumin, salt, and pepper. Coat the pork with the marinade and refrigerate for several hours or overnight. Roast slowly until the pork is tender and cooked through.",
+      "ja": "つぶしたニンニク、柑橘類の果汁、オレガノ、クミン、塩、こしょうを混ぜて漬けだれを作ります。豚肉にたれを塗り、数時間または一晩冷蔵庫で漬けます。豚肉が柔らかくなり、中まで火が通るまでじっくり焼きます。"
+    }
+  },
+  "image": "Pictures/Lechon Asado.jpeg"
+}

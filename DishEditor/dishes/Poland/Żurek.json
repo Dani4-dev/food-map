@@ -1,0 +1,28 @@
+{
+  "id": "c2d3e4f5-6789-4abc-9def-323456789003",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Zurek",
+    "ja": "ジュレック"
+  },
+  "origin": {
+    "country": "POL",
+    "region": "Poland"
+  },
+  "updatedAt": "2026-11-05T02:39:59.269199+00:00",
+  "description": {
+    "en": "Żurek is a traditional Polish sour rye soup made with fermented rye flour starter, sausage, and often potatoes. It is commonly served with a boiled egg.",
+    "ja": "ジュレックは、発酵させたライ麦粉の液を使って作るポーランドの伝統的な酸味のあるスープです。ソーセージやじゃがいもを入れることが多く、ゆで卵を添えて食べます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Fermented rye flour starter, water or meat stock, white sausage, smoked bacon, potatoes, onion, garlic, marjoram, salt, black pepper, and boiled eggs.",
+      "ja": "発酵させたライ麦粉の液、水または肉のスープ、白ソーセージ、ベーコン、じゃがいも、玉ねぎ、にんにく、マジョラム、塩、黒こしょう、ゆで卵。"
+    },
+    "preparation": {
+      "en": "Cook the sausage, bacon, onion, and garlic in water or stock. Add the potatoes and simmer until tender. Slowly pour in the fermented rye starter while stirring. Season with marjoram, salt, and pepper, then simmer gently. Serve hot with a boiled egg.",
+      "ja": "水またはスープでソーセージ、ベーコン、玉ねぎ、にんにくを煮ます。じゃがいもを加え、柔らかくなるまで煮ます。混ぜながら発酵させたライ麦粉の液をゆっくり加えます。マジョラム、塩、こしょうで味を調え、弱火で煮ます。ゆで卵を添えて温かいうちに出します。"
+    }
+  },
+  "image": "Pictures/Zurek.jpg"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "a1b2c3d4-1006-4abc-9def-623456789006",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Picadillo a la Habanera",
+    "ja": "ピカディージョ・ア・ラ・アバネラ"
+  },
+  "origin": {
+    "country": "CUB",
+    "region": "Havana, Cuba",
+    "city": "Havana"
+  },
+  "description": {
+    "en": "Picadillo a la Habanera is a Cuban-style ground beef dish cooked with tomatoes, onions, peppers, olives, and capers. Some versions also include raisins and potatoes.",
+    "ja": "ピカディージョ・ア・ラ・アバネラは、ひき肉をトマト、玉ねぎ、ピーマン、オリーブ、ケッパーと一緒に煮込んだキューバ風の料理です。レーズンやじゃがいもを加える作り方もあります。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Ground beef, tomatoes, onions, green bell peppers, garlic, green olives, capers, olive oil, cumin, oregano, salt, and black pepper. Raisins and potatoes are optional.",
+      "ja": "牛ひき肉、トマト、玉ねぎ、緑のピーマン、ニンニク、グリーンオリーブ、ケッパー、オリーブオイル、クミン、オレガノ、塩、黒こしょう。レーズンとじゃがいもはお好みで加えます。"
+    },
+    "preparation": {
+      "en": "Heat olive oil and sauté onions, peppers, and garlic. Add ground beef and cook until browned. Stir in tomatoes, olives, capers, and seasonings. Simmer until the sauce thickens and the flavors combine. Add raisins or potatoes if desired.",
+      "ja": "オリーブオイルを熱し、玉ねぎ、ピーマン、ニンニクを炒めます。牛ひき肉を加え、色が変わるまで炒めます。トマト、オリーブ、ケッパー、調味料を加えます。ソースにとろみがつき、味がなじむまで煮込みます。お好みでレーズンやじゃがいもを加えます。"
+    }
+  },
+  "image": "Pictures/Picadillo a la Habanera.jpeg"
+}

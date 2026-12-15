@@ -1,0 +1,28 @@
+{
+  "id": "d3e4f5a6-7890-4abc-9def-423456789002",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Iraqi Dolma",
+    "ja": "イラク風ドルマ"
+  },
+  "origin": {
+    "country": "IRQ",
+    "region": "Iraq"
+  },
+  "updatedAt": "2026-11-05T04:56:40.958730+00:00",
+  "description": {
+    "en": "Iraqi Dolma is a traditional dish of vegetables such as onions, zucchini, eggplant, and grape leaves stuffed with rice, herbs, and minced meat. The stuffed vegetables are cooked together in a tangy tomato-based sauce.",
+    "ja": "イラク風ドルマは、玉ねぎ、ズッキーニ、ナス、ぶどうの葉などに、米、ハーブ、ひき肉を詰めた伝統料理です。詰めた野菜を、酸味のあるトマトベースのソースで一緒に煮込みます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Grape leaves, onions, zucchini, eggplant, tomatoes, rice, minced beef or lamb, parsley, dill, tomato paste, lemon juice, salt, and spices.",
+      "ja": "ぶどうの葉、玉ねぎ、ズッキーニ、ナス、トマト、米、牛肉または羊肉のひき肉、パセリ、ディル、トマトペースト、レモン汁、塩、スパイス。"
+    },
+    "preparation": {
+      "en": "Mix washed rice with minced meat, chopped herbs, tomato paste, lemon juice, salt, and spices. Prepare the vegetables by hollowing them out and softening the grape leaves. Fill the vegetables and roll the grape leaves around the rice mixture. Arrange everything tightly in a pot, add water or broth with lemon juice and tomato paste, and simmer until the rice and vegetables are tender.",
+      "ja": "洗った米に、ひき肉、刻んだハーブ、トマトペースト、レモン汁、塩、スパイスを混ぜます。野菜の中をくり抜き、ぶどうの葉を柔らかくします。野菜に具を詰め、ぶどうの葉で米の具を巻きます。鍋にすき間なく並べ、レモン汁とトマトペーストを加えた水またはスープを注ぎ、米と野菜が柔らかくなるまで煮込みます。"
+    }
+  },
+  "image": "Pictures/Iraqi Dolma.jpg"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "9c324d56-7e89-4fa1-c234-5a6b7d8e9013",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Sudanese Mulah",
+    "ja": "スーダン風ムラー"
+  },
+  "origin": {
+    "country": "SDN",
+    "region": "Sudan"
+  },
+  "updatedAt": "2026-11-05T01:22:38.027570+00:00",
+  "description": {
+    "en": "Mulah is a traditional Sudanese stew or sauce. Different versions are prepared with meat, dried okra, peanut butter, or other local ingredients and are commonly eaten with kisra.",
+    "ja": "ムラーは、スーダンの伝統的な煮込み料理やソースです。肉、乾燥オクラ、ピーナッツバターなどを使ったさまざまな種類があり、キスラと一緒に食べます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Dried okra, meat, onion, tomato paste, peanut butter, water, salt, and spices.",
+      "ja": "乾燥オクラ、肉、玉ねぎ、トマトペースト、ピーナッツバター、水、塩、香辛料。"
+    },
+    "preparation": {
+      "en": "Cook the onion and meat in a pot. Add water, dried okra, tomato paste, and spices. Stir in peanut butter if desired and simmer until the stew thickens. Serve with kisra.",
+      "ja": "鍋で玉ねぎと肉を炒めます。水、乾燥オクラ、トマトペースト、香辛料を加えます。お好みでピーナッツバターを混ぜ、とろみが付くまで煮込みます。キスラと一緒に盛り付けます。"
+    }
+  },
+  "image": "Pictures/Sudanese Mulah.jpg"
+}

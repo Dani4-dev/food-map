@@ -1,0 +1,28 @@
+{
+  "id": "c2d3e4f5-6789-4abc-9def-323456789001",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Pierogi",
+    "ja": "ピエロギ"
+  },
+  "origin": {
+    "country": "POL",
+    "region": "Poland"
+  },
+  "updatedAt": "2026-11-05T02:42:31.576749+00:00",
+  "description": {
+    "en": "Pierogi are traditional Polish dumplings made from soft dough and filled with ingredients such as potatoes, cheese, meat, or cabbage and mushrooms. They are usually boiled and sometimes pan-fried.",
+    "ja": "ピエロギは、柔らかい生地にじゃがいも、チーズ、肉、キャベツ、きのこなどを包んだポーランドの伝統的な料理です。通常はゆでて、場合によってはフライパンで焼きます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Wheat flour, warm water, egg, salt, potatoes, farmer's cheese, onion, and butter.",
+      "ja": "小麦粉、ぬるま湯、卵、塩、じゃがいも、フレッシュチーズ、玉ねぎ、バター。"
+    },
+    "preparation": {
+      "en": "Mix flour, warm water, egg, and salt to make a smooth dough. Boil the potatoes, mash them, and mix with cheese and fried onion. Roll out the dough, cut into circles, add the filling, and seal the edges. Boil the dumplings until they float to the surface. They can also be lightly pan-fried in butter.",
+      "ja": "小麦粉、ぬるま湯、卵、塩を混ぜて、なめらかな生地を作ります。じゃがいもをゆでてつぶし、チーズと炒めた玉ねぎを混ぜます。生地を薄く伸ばして丸く切り、具を入れて端を閉じます。水に入れて、表面に浮いてくるまでゆでます。好みでバターを使って軽く焼くこともできます。"
+    }
+  },
+  "image": "Pictures/Pierogi.jpg"
+}

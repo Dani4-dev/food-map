@@ -1,0 +1,28 @@
+{
+  "id": "a1b2c3d4-1004-4abc-9def-623456789004",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Yuca con Mojo",
+    "ja": "ユカ・コン・モホ"
+  },
+  "origin": {
+    "country": "CUB",
+    "region": "Cuba",
+    "city": ""
+  },
+  "description": {
+    "en": "Yuca con Mojo is a popular Cuban side dish made from boiled cassava topped with a garlic and citrus sauce called mojo.",
+    "ja": "ユカ・コン・モホは、ゆでたキャッサバにモホと呼ばれるニンニクと柑橘類のソースをかけた、キューバで人気の付け合わせ料理です。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Cassava (yuca), garlic, sour orange juice or lime juice, olive oil, salt, and sliced onions.",
+      "ja": "キャッサバ（ユカ）、ニンニク、ビターオレンジ果汁またはライム果汁、オリーブオイル、塩、薄切り玉ねぎ。"
+    },
+    "preparation": {
+      "en": "Peel and cut the cassava into pieces. Boil it in salted water until soft. Heat olive oil and gently cook the garlic and onions. Add citrus juice and salt to make the mojo sauce. Pour the sauce over the boiled cassava and serve.",
+      "ja": "キャッサバの皮をむき、食べやすい大きさに切ります。塩を入れた湯で柔らかくなるまでゆでます。オリーブオイルを熱し、ニンニクと玉ねぎを軽く炒めます。柑橘類の果汁と塩を加えてモホソースを作ります。ゆでたキャッサバにソースをかけて出します。"
+    }
+  },
+  "image": "Pictures/Yuca con Mojo.jpeg"
+}

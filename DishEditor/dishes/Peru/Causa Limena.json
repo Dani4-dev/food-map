@@ -1,0 +1,28 @@
+{
+  "id": "b2c3d4e5-2006-4abc-9def-723456789006",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Causa Limena",
+    "ja": "カウサ・リメーニャ"
+  },
+  "origin": {
+    "country": "PER",
+    "region": "Lima",
+    "city": "Lima"
+  },
+  "description": {
+    "en": "Causa Limena is a traditional Peruvian cold potato dish made with mashed yellow potatoes seasoned with lime juice, oil, and aji amarillo chili. It is commonly layered or filled with chicken salad, tuna, or avocado.",
+    "ja": "カウサ・リメーニャは、黄色いじゃがいもをつぶし、ライム果汁、油、アヒ・アマリージョで味付けしたペルーの伝統的な冷たい料理です。鶏肉のサラダ、ツナ、またはアボカドを挟んで作ることが多いです。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Yellow potatoes, aji amarillo chili paste, lime juice, vegetable oil, salt, cooked chicken, mayonnaise, avocado, and boiled eggs.",
+      "ja": "黄色いじゃがいも、アヒ・アマリージョのペースト、ライム果汁、植物油、塩、ゆでた鶏肉、マヨネーズ、アボカド、ゆで卵。"
+    },
+    "preparation": {
+      "en": "Boil and peel the potatoes, then mash them until smooth. Mix with aji amarillo paste, lime juice, oil, and salt. Combine shredded chicken with mayonnaise. Place a layer of seasoned potato mixture in a mold, add the chicken filling and avocado, then cover with another layer of potato. Chill before serving and garnish with boiled egg.",
+      "ja": "じゃがいもをゆでて皮をむき、なめらかにつぶします。アヒ・アマリージョのペースト、ライム果汁、油、塩を混ぜます。細かく裂いた鶏肉とマヨネーズを合わせます。型に味付けしたじゃがいもを敷き、鶏肉の具とアボカドをのせ、さらにじゃがいもで覆います。冷蔵庫で冷やしてから、ゆで卵を飾って出します。"
+    }
+  },
+  "image": "Pictures/Causa Limena.jpeg"
+}

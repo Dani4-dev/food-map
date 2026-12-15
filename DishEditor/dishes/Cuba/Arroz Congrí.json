@@ -1,0 +1,28 @@
+{
+  "id": "a1b2c3d4-1002-4abc-9def-623456789002",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Arroz Congri",
+    "ja": "アロス・コングリ"
+  },
+  "origin": {
+    "country": "CUB",
+    "region": "Cuba",
+    "city": ""
+  },
+  "description": {
+    "en": "Arroz Congri is a traditional Cuban rice dish cooked together with black beans, garlic, onions, peppers, and spices. It is a popular side dish in Cuban meals.",
+    "ja": "アロス・コングリは、黒豆、ニンニク、玉ねぎ、ピーマン、香辛料と一緒に炊いたキューバの伝統的な米料理です。キューバの食事でよく食べられる付け合わせです。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "White rice, dried black beans, water or bean cooking liquid, onions, green bell peppers, garlic, oil, cumin, oregano, and salt.",
+      "ja": "白米、乾燥黒豆、水または豆の煮汁、玉ねぎ、緑のピーマン、ニンニク、油、クミン、オレガノ、塩。"
+    },
+    "preparation": {
+      "en": "Cook the black beans until tender and keep some of their cooking liquid. Sauté onions, peppers, and garlic. Add the rice, beans, bean liquid, and seasonings. Cover and cook until the rice is tender and the liquid is absorbed.",
+      "ja": "黒豆を柔らかくなるまで煮て、煮汁を少し残します。玉ねぎ、ピーマン、ニンニクを炒めます。米、豆、豆の煮汁、調味料を加えます。ふたをして、米が柔らかくなり、煮汁がなくなるまで炊きます。"
+    }
+  },
+  "image": "Pictures/Arroz Congri.jpeg"
+}

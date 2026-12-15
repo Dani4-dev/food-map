@@ -1,0 +1,28 @@
+{
+  "id": "6d04f5a7-8b19-4c23-d456-0e1f2a3b4567",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Lutefisk",
+    "ja": "ルーテフィスク"
+  },
+  "origin": {
+    "country": "NOR",
+    "region": "Norway"
+  },
+  "updatedAt": "2026-11-05T01:37:53.151524+00:00",
+  "description": {
+    "en": "Lutefisk is a traditional Nordic fish dish that is especially popular in Norway during Christmas. It is made from dried whitefish that has been prepared with a traditional lye treatment and then rehydrated.",
+    "ja": "ルーテフィスクは、ノルウェーで特にクリスマスの時期に人気がある北欧の伝統的な魚料理です。乾燥した白身魚を伝統的なアルカリ処理で加工し、水で戻して作ります。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Prepared lutefisk, salt, butter, and black pepper. Optional sides include bacon, peas, and potatoes.",
+      "ja": "下処理済みのルーテフィスク、塩、バター、黒こしょう。付け合わせにはベーコン、グリーンピース、ジャガイモなどを使います。"
+    },
+    "preparation": {
+      "en": "Use properly prepared and rehydrated lutefisk. Season it with salt and cook gently in the oven or by steaming until it becomes tender and flaky. Serve with butter and traditional side dishes.",
+      "ja": "適切に下処理して水で戻したルーテフィスクを使います。塩で味付けし、オーブンまたは蒸し器で身が柔らかくなるまで加熱します。バターや伝統的な付け合わせと一緒に食べます。"
+    }
+  },
+  "image": "Pictures/Lutefisk.jpg"
+}

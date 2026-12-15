@@ -1,0 +1,28 @@
+{
+  "id": "a1c2e3f4-5678-4abc-9def-123456789001",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Jollof Rice",
+    "ja": "ジョロフライス"
+  },
+  "origin": {
+    "country": "GHA",
+    "region": "West Africa"
+  },
+  "updatedAt": "2026-11-05T01:46:27.624196+00:00",
+  "description": {
+    "en": "Jollof Rice is a popular West African rice dish widely enjoyed in Ghana. It is cooked in a flavorful tomato and pepper sauce with spices.",
+    "ja": "ジョロフライスは、西アフリカで人気があり、ガーナでもよく食べられている米料理です。トマトや唐辛子、スパイスを使ったソースでご飯を炊きます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Long-grain rice, tomatoes, tomato paste, onions, red bell peppers, hot peppers, vegetable oil, garlic, ginger, salt, and spices.",
+      "ja": "長粒米、トマト、トマトペースト、玉ねぎ、赤パプリカ、唐辛子、植物油、にんにく、しょうが、塩、スパイス。"
+    },
+    "preparation": {
+      "en": "Blend the tomatoes, peppers, onions, garlic, and ginger. Fry the tomato paste in oil, add the blended mixture and spices, and cook until thick. Add the rice and water or stock, cover, and cook until the rice is tender and has absorbed the sauce.",
+      "ja": "トマト、唐辛子、玉ねぎ、にんにく、しょうがをミキサーで混ぜます。油でトマトペーストを炒め、混ぜた材料とスパイスを加えて煮詰めます。米と水またはスープを加え、ふたをして、米が柔らかくなりソースを吸収するまで炊きます。"
+    }
+  },
+  "image": "Pictures/Jollof Rice.jpg"
+}

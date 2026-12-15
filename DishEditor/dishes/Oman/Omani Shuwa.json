@@ -1,0 +1,27 @@
+{
+  "id": "d21a8f64-3b75-4e90-a126-5c8d2f7b3941",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Shuwa",
+    "ja": "シュワ"
+  },
+  "origin": {
+    "country": "OMN"
+  },
+  "updatedAt": "2026-10-29T01:52:04.221637+00:00",
+  "description": {
+    "en": "Shuwa is a traditional Omani celebratory dish made with marinated lamb or goat. The meat is wrapped in leaves and slowly cooked for many hours until tender and flavorful.",
+    "ja": "シュワは、味付けした羊肉や山羊肉を使うオマーンの伝統的なお祝い料理です。肉を葉で包み、長時間じっくり加熱して柔らかく仕上げます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Lamb or goat, garlic, vinegar, chili peppers, coriander, cumin, cardamom, black pepper, salt, and oil.",
+      "ja": "羊肉または山羊肉、にんにく、酢、唐辛子、コリアンダー、クミン、カルダモン、黒こしょう、塩、油。"
+    },
+    "preparation": {
+      "en": "Mix garlic, vinegar, chili peppers, spices, salt, and oil. Coat the meat with the mixture and marinate it. Wrap the meat in suitable leaves and cook slowly for several hours until tender.",
+      "ja": "にんにく、酢、唐辛子、香辛料、塩、油を混ぜます。肉に塗って漬け込み、葉で包みます。肉が柔らかくなるまで数時間じっくり加熱します。"
+    }
+  },
+  "image": "Pictures/Shuwa.jpg"
+}

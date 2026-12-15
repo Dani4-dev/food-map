@@ -1,0 +1,28 @@
+{
+  "id": "c03f4e86-9d57-4fb2-b348-5a7c0b9e4263",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Turkish Pide",
+    "ja": "トルコのピデ"
+  },
+  "origin": {
+    "country": "TUR",
+    "region": "Black Sea Region"
+  },
+  "updatedAt": "2026-10-29T01:49:08.606485+00:00",
+  "description": {
+    "en": "Pide is a traditional Turkish flatbread shaped like a boat. It is commonly topped with cheese, minced meat, eggs, or vegetables and baked in a hot oven.",
+    "ja": "ピデは、船のような形をしたトルコの伝統的なパン料理です。チーズ、ひき肉、卵、野菜などをのせ、高温のオーブンで焼きます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Flour, yeast, water, salt, olive oil, cheese, minced meat, and optional eggs or vegetables.",
+      "ja": "小麦粉、イースト、水、塩、オリーブオイル、チーズ、ひき肉、お好みで卵や野菜。"
+    },
+    "preparation": {
+      "en": "Prepare a dough with flour, yeast, water, salt, and oil. Shape it into an oval, add cheese or seasoned meat, fold the edges, and bake until golden.",
+      "ja": "小麦粉、イースト、水、塩、油で生地を作ります。楕円形に伸ばし、チーズや味付けしたひき肉をのせ、縁を折ってきつね色になるまで焼きます。"
+    }
+  },
+  "image": "Pictures/Turkish Pide.jpg"
+}

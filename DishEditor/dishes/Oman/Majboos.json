@@ -1,0 +1,27 @@
+{
+  "id": "e32b9a75-4c86-4f01-b237-6d9e3a8c4052",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Omani Majboos",
+    "ja": "オマーン風マジュブース"
+  },
+  "origin": {
+    "country": "OMN"
+  },
+  "updatedAt": "2026-10-29T01:53:58.034923+00:00",
+  "description": {
+    "en": "Majboos is a popular rice dish in Oman prepared with chicken or meat, tomatoes, and aromatic spices. It is commonly served at family meals and celebrations.",
+    "ja": "マジュブースは、鶏肉やほかの肉、トマト、香辛料を使って作るオマーンで人気のご飯料理です。家族の食事やお祝いのときによく食べられています。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Rice, chicken or lamb, onion, garlic, tomatoes, cardamom, cinnamon, turmeric, black pepper, salt, and oil.",
+      "ja": "米、鶏肉または羊肉、玉ねぎ、にんにく、トマト、カルダモン、シナモン、ターメリック、黒こしょう、塩、油。"
+    },
+    "preparation": {
+      "en": "Fry the onion and garlic in oil. Add the meat, tomatoes, and spices, then cook with water until the meat is tender. Add rice and simmer until the rice absorbs the broth.",
+      "ja": "油で玉ねぎとにんにくを炒めます。肉、トマト、香辛料、水を加え、肉が柔らかくなるまで煮ます。米を加え、スープの味がしみ込むまで炊きます。"
+    }
+  },
+  "image": "Pictures/Omani Majboos.jpg"
+}

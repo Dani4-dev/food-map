@@ -1,0 +1,27 @@
+{
+  "id": "874b5c32-9d06-4e73-b284-0e1f6a7d3952",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Thareed",
+    "ja": "サリード"
+  },
+  "origin": {
+    "country": "QAT"
+  },
+  "updatedAt": "2026-10-29T01:47:16.830273+00:00",
+  "description": {
+    "en": "Thareed is a traditional Gulf dish popular in Qatar. It consists of flatbread soaked in a flavorful meat and vegetable stew and is especially enjoyed during Ramadan.",
+    "ja": "サリードはカタールで親しまれている湾岸地域の伝統料理です。肉や野菜の煮込みスープを薄いパンにしみ込ませて作り、特にラマダンの時期によく食べられています。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Flatbread, chicken or lamb, potatoes, carrots, tomatoes, onion, garlic, spices, and water.",
+      "ja": "薄いパン、鶏肉または羊肉、じゃがいも、にんじん、トマト、玉ねぎ、にんにく、香辛料、水。"
+    },
+    "preparation": {
+      "en": "Cook the onion, garlic, and meat with spices. Add tomatoes, vegetables, and water, then simmer until tender. Place pieces of flatbread in a serving dish and pour the stew over them.",
+      "ja": "玉ねぎ、にんにく、肉を香辛料と一緒に煮ます。トマト、野菜、水を加え、柔らかくなるまで煮込みます。皿に薄いパンを置き、その上から煮込み料理をかけます。"
+    }
+  },
+  "image": "Pictures/Thareed.jpg"
+}

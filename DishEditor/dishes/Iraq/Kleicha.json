@@ -1,0 +1,28 @@
+{
+  "id": "d3e4f5a6-7890-4abc-9def-423456789005",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Kleicha",
+    "ja": "クレイチャ"
+  },
+  "origin": {
+    "country": "IRQ",
+    "region": "Iraq"
+  },
+  "updatedAt": "2026-11-05T04:57:42.162766+00:00",
+  "description": {
+    "en": "Kleicha is a traditional Iraqi pastry often prepared for celebrations and holidays. It is made from a soft, spiced dough and commonly filled with date paste, although some versions contain nuts.",
+    "ja": "クレイチャは、お祝い事や祝日に作られるイラクの伝統的な焼き菓子です。スパイスを加えた柔らかい生地で作り、ナツメヤシのペーストを詰めることが多く、ナッツ入りの種類もあります。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Wheat flour, butter or ghee, yeast, warm milk, sugar, cardamom, fennel seeds, date paste, and a little salt.",
+      "ja": "小麦粉、バターまたはギー、イースト、温かい牛乳、砂糖、カルダモン、フェンネルシード、ナツメヤシのペースト、少量の塩。"
+    },
+    "preparation": {
+      "en": "Mix the flour with yeast, sugar, cardamom, fennel seeds, and salt. Add melted butter or ghee and warm milk, then knead into a soft dough. Let it rise. Roll out the dough, spread or place date paste inside, shape into small pastries, and bake until golden.",
+      "ja": "小麦粉にイースト、砂糖、カルダモン、フェンネルシード、塩を混ぜます。溶かしたバターまたはギーと温かい牛乳を加え、柔らかい生地になるまでこねます。発酵させた後、生地を伸ばしてナツメヤシのペーストを包み、小さな焼き菓子の形に整えます。きつね色になるまでオーブンで焼きます。"
+    }
+  },
+  "image": "Pictures/Kleicha.jpg"
+}

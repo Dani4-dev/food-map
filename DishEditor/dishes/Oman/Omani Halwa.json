@@ -1,0 +1,27 @@
+{
+  "id": "b65e2da8-7f19-4234-e56a-9b2c6d1f7385",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Omani Halwa",
+    "ja": "オマーン・ハルワ"
+  },
+  "origin": {
+    "country": "OMN"
+  },
+  "updatedAt": "2026-10-29T01:53:23.028204+00:00",
+  "description": {
+    "en": "Omani Halwa is a famous traditional sweet with a thick, jelly-like texture. It is made with sugar, starch, rose water, and spices and is often served to guests with coffee.",
+    "ja": "オマーン・ハルワは、ゼリーのような食感が特徴の有名な伝統菓子です。砂糖、でんぷん、ローズウォーター、香辛料などで作られ、コーヒーと一緒に客にふるまわれます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Sugar, water, starch, rose water, cardamom, saffron, nuts, and ghee.",
+      "ja": "砂糖、水、でんぷん、ローズウォーター、カルダモン、サフラン、ナッツ、ギー。"
+    },
+    "preparation": {
+      "en": "Dissolve sugar in water and add starch while stirring. Add rose water, cardamom, saffron, and ghee. Cook slowly while stirring until the mixture becomes thick and glossy. Add nuts and let it cool.",
+      "ja": "水に砂糖を溶かし、混ぜながらでんぷんを加えます。ローズウォーター、カルダモン、サフラン、ギーを加えます。とろみとつやが出るまで弱火で混ぜながら煮ます。ナッツを加え、冷まします。"
+    }
+  },
+  "image": "Pictures/Omani Halwa.jpg"
+}

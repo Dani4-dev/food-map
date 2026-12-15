@@ -1,0 +1,28 @@
+{
+  "id": "d3e4f5a6-7890-4abc-9def-423456789003",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Quzi",
+    "ja": "クーズィー"
+  },
+  "origin": {
+    "country": "IRQ",
+    "region": "Iraq"
+  },
+  "updatedAt": "2026-11-05T04:59:05.008862+00:00",
+  "description": {
+    "en": "Quzi is a well-known Iraqi celebratory dish made with slow-roasted or braised lamb served over spiced rice. It is often garnished with toasted nuts and raisins.",
+    "ja": "クーズィーは、じっくり焼いた、または煮込んだ羊肉をスパイス入りのご飯の上に盛り付けるイラクの有名な祝い料理です。炒ったナッツやレーズンを添えることもあります。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Lamb, basmati rice, onions, garlic, cinnamon, cardamom, black pepper, turmeric, stock, almonds or pine nuts, raisins, and salt.",
+      "ja": "羊肉、バスマティライス、玉ねぎ、にんにく、シナモン、カルダモン、黒こしょう、ターメリック、スープ、アーモンドまたは松の実、レーズン、塩。"
+    },
+    "preparation": {
+      "en": "Season the lamb with salt and spices, then roast or braise it slowly until very tender. Cook the rice in seasoned stock with onions and spices. Toast the nuts and raisins separately. Serve the lamb over the rice and garnish with the toasted nuts and raisins.",
+      "ja": "羊肉に塩とスパイスで味を付け、柔らかくなるまでじっくり焼くか煮込みます。玉ねぎとスパイスを入れたスープで米を炊きます。ナッツとレーズンは別に炒ります。ご飯の上に羊肉を盛り付け、ナッツとレーズンを添えます。"
+    }
+  },
+  "image": "Pictures/Quzi.jpg"
+}

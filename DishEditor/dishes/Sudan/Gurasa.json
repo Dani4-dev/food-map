@@ -1,0 +1,28 @@
+{
+  "id": "1e546f78-9a01-4bc3-e456-7c8d9e0f1235",
+  "createdAt": "2026-10-29T01:00:00+00:00",
+  "name": {
+    "en": "Sudanese Gurasa",
+    "ja": "スーダン風グラサ"
+  },
+  "origin": {
+    "country": "SDN",
+    "region": "Northern Sudan"
+  },
+  "updatedAt": "2026-11-05T01:21:36.374266+00:00",
+  "description": {
+    "en": "Gurasa is a traditional thick Sudanese flatbread made from wheat flour. It is soft and commonly served with meat stews, vegetables, or sauces.",
+    "ja": "グラサは、小麦粉から作るスーダンの伝統的な厚めのパンです。柔らかく、肉の煮込み料理や野菜、ソースと一緒に食べます。"
+  },
+  "recipe": {
+    "ingredients": {
+      "en": "Wheat flour, water, yeast, salt, and a little oil.",
+      "ja": "小麦粉、水、イースト、塩、少量の油。"
+    },
+    "preparation": {
+      "en": "Mix the flour, water, yeast, and salt to make a soft batter. Allow it to rest and rise. Pour the batter onto a hot pan and cook until both sides are done. Serve with stew or sauce.",
+      "ja": "小麦粉、水、イースト、塩を混ぜて柔らかい生地を作ります。休ませて発酵させます。熱したフライパンに生地を流し、両面に火が通るまで焼きます。煮込み料理やソースと一緒に食べます。"
+    }
+  },
+  "image": "Pictures/Sudanese Gurasa.jpg"
+}
