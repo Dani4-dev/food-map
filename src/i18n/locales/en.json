@@ -61,7 +61,8 @@
     "title": "Discover dishes by region",
     "languageSwitch": "日本語",
     "languageSwitchAria": "Switch to Japanese",
-    "languageSelect": "Select language"
+    "languageSelect": "Select language",
+    "changePassword": "Change password"
   },
   "editor": {
     "open": "Edit dishes",
@@ -122,6 +123,23 @@
     "configError": "Account setup is unavailable because Supabase is not configured.",
     "passwordTooShort": "Use a password with at least 8 characters.",
     "passwordMismatch": "The passwords do not match."
+  },
+  "passwordChange": {
+    "eyebrow": "Account security",
+    "title": "Change your password",
+    "successTitle": "Password updated",
+    "loading": "Checking your account…",
+    "email": "Email",
+    "newPassword": "New password",
+    "confirmPassword": "Confirm new password",
+    "submit": "Update password",
+    "saving": "Updating your password…",
+    "successCopy": "Your password has been changed.",
+    "return": "Continue to FoodMap",
+    "signIn": "Sign in to continue",
+    "configError": "Password changes are unavailable because Supabase is not configured.",
+    "tooShort": "Use a password with at least 8 characters.",
+    "mismatch": "The passwords do not match."
   },
   "worldMap": {
     "title": "World Map",

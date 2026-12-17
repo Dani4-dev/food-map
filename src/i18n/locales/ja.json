@@ -61,7 +61,8 @@
     "title": "地域ごとの料理を探す",
     "languageSwitch": "English",
     "languageSwitchAria": "英語に切り替える",
-    "languageSelect": "表示言語を選択"
+    "languageSelect": "表示言語を選択",
+    "changePassword": "パスワードを変更"
   },
   "editor": {
     "open": "料理を編集",
@@ -122,6 +123,23 @@
     "configError": "Supabaseが設定されていないため、アカウントを設定できません。",
     "passwordTooShort": "8文字以上のパスワードを入力してください。",
     "passwordMismatch": "パスワードが一致しません。"
+  },
+  "passwordChange": {
+    "eyebrow": "アカウントのセキュリティ",
+    "title": "パスワードを変更",
+    "successTitle": "パスワードを変更しました",
+    "loading": "アカウントを確認しています…",
+    "email": "メールアドレス",
+    "newPassword": "新しいパスワード",
+    "confirmPassword": "新しいパスワードを確認",
+    "submit": "パスワードを更新",
+    "saving": "パスワードを更新しています…",
+    "successCopy": "パスワードを変更しました。",
+    "return": "FoodMapに戻る",
+    "signIn": "続けるにはログインしてください",
+    "configError": "Supabaseが設定されていないため、パスワードを変更できません。",
+    "tooShort": "8文字以上のパスワードを入力してください。",
+    "mismatch": "パスワードが一致しません。"
   },
   "worldMap": {
     "title": "世界地図",

@@ -16,6 +16,10 @@ import {
   InviteAcceptancePage,
   isInviteAcceptanceUrl,
 } from './components/InviteAcceptancePage'
+import {
+  isPasswordChangeUrl,
+  PasswordChangePage,
+} from './components/PasswordChangePage'
 
 function App() {
   const { t, i18n } = useTranslation()
@@ -121,6 +125,7 @@ function App() {
     }
     setQuery(suggestion.label)
   }
+  if (isPasswordChangeUrl()) return <PasswordChangePage />
   if (isInviteAcceptanceUrl()) return <InviteAcceptancePage />
   return (
     <div className="app-shell">
@@ -146,6 +151,17 @@ function App() {
               if (deletedId === detailsId) setDetailsId(null)
             }}
           />
+          <a
+            className="header-profile-link"
+            href={`${import.meta.env.BASE_URL}?change-password=1`}
+            aria-label={t('app.changePassword')}
+            title={t('app.changePassword')}
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="8" r="3.5" />
+              <path d="M5 21v-1a7 7 0 0 1 14 0v1z" />
+            </svg>
+          </a>
           <select
             className="language-select"
             value={i18n.language.startsWith('ja') ? 'ja' : 'en'}
