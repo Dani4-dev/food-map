@@ -1,0 +1,106 @@
+.invite-page {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 2rem 1rem;
+  background:
+    radial-gradient(ellipse at 10% 5%, #e8ebdc 0, transparent 40%),
+    #f6f5ef;
+}
+
+.invite-card {
+  width: min(100%, 440px);
+  padding: clamp(1.5rem, 5vw, 2.5rem);
+  border: 1px solid #dce0d7;
+  border-radius: 1.25rem;
+  background: #fffefa;
+  box-shadow: 0 20px 65px #283c3212;
+}
+
+.invite-brand {
+  display: inline-block;
+  margin-bottom: 2rem;
+  color: #283c32;
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: -0.06em;
+  text-decoration: none;
+}
+
+.invite-brand span {
+  font-weight: 400;
+}
+
+.invite-eyebrow {
+  margin-bottom: 0.55rem;
+  color: #74806e;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.invite-card h1 {
+  margin-bottom: 1.4rem;
+  font-family: Georgia, serif;
+  font-size: clamp(1.8rem, 7vw, 2.3rem);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+}
+
+.invite-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.invite-form label {
+  display: grid;
+  gap: 0.4rem;
+  color: #625e51;
+  font-size: 0.88rem;
+}
+
+.invite-form input {
+  width: 100%;
+  border: 1px solid #d8ddd1;
+  border-radius: 0.6rem;
+  padding: 0.8rem 0.9rem;
+  background: white;
+  color: #283c32;
+  font: inherit;
+}
+
+.invite-form input[readonly] {
+  background: #f2f2eb;
+  color: #72766b;
+}
+
+.invite-form button,
+.invite-return {
+  display: inline-block;
+  border: 0;
+  border-radius: 999px;
+  padding: 0.8rem 1.2rem;
+  background: #314d3c;
+  color: white;
+  font: inherit;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.invite-success-copy {
+  color: #526c42;
+  line-height: 1.6;
+}
+
+.invite-error {
+  margin-top: 1rem;
+  color: #a2493e;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.invite-return {
+  margin-top: 0.5rem;
+}

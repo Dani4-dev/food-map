@@ -108,6 +108,24 @@ Static Site environment variables when deploying. The included `render.yaml`
 configures the free static site and uses `/` as its asset base; the default Vite
 base remains `/food-map/` for GitHub Pages.
 
+### Inviting editors
+
+In Supabase **Authentication → URL Configuration**, set the Site URL to
+`https://foodmap-vkjl.onrender.com/?invite=1` and add that URL to the allowed
+Redirect URLs. Keep the Invite user email template's confirmation link
+(`{{ .ConfirmationURL }}`). Then use **Authentication → Users → Add user → Send
+invitation**. The invite link opens the site's password setup page with the
+invited email prefilled.
+
+To grant the invited person permission to edit dishes, run this in the SQL Editor
+after sending the invitation (replace the email):
+
+```sql
+insert into public.dish_editors (user_id)
+select id from auth.users where email = 'editor@example.com'
+on conflict do nothing;
+```
+
 ## 日本語
 
 地図で国を選び、拡大すると地域や都市をクリックして郷土料理を探せます。

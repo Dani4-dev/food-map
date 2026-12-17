@@ -106,6 +106,23 @@
     "deleted": "料理を削除しました。",
     "imageUploaded": "画像をアップロードしました。変更を保存してください。"
   },
+  "invite": {
+    "eyebrow": "FoodMap チームへの招待",
+    "title": "アカウント設定を完了してください",
+    "successTitle": "アカウントの準備ができました",
+    "loading": "招待を確認しています…",
+    "email": "招待されたメールアドレス",
+    "password": "パスワードを作成",
+    "confirmPassword": "パスワードを確認",
+    "submit": "パスワードを設定して参加",
+    "saving": "パスワードを保存しています…",
+    "successCopy": "招待を承認しました。ログインして料理を編集できます。",
+    "return": "FoodMapに戻る",
+    "invalid": "招待が無効か、有効期限が切れています。サイト管理者に再送を依頼してください。",
+    "configError": "Supabaseが設定されていないため、アカウントを設定できません。",
+    "passwordTooShort": "8文字以上のパスワードを入力してください。",
+    "passwordMismatch": "パスワードが一致しません。"
+  },
   "worldMap": {
     "title": "世界地図",
     "instructions": "国をクリックして選択してください。",

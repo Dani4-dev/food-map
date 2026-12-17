@@ -106,6 +106,23 @@
     "deleted": "Dish deleted.",
     "imageUploaded": "Image uploaded. Save the dish to keep the change."
   },
+  "invite": {
+    "eyebrow": "FoodMap team invitation",
+    "title": "Finish setting up your account",
+    "successTitle": "Your account is ready",
+    "loading": "Checking your invitation…",
+    "email": "Invited email address",
+    "password": "Create a password",
+    "confirmPassword": "Confirm password",
+    "submit": "Set password and join",
+    "saving": "Saving your password…",
+    "successCopy": "Your invitation has been accepted. You can now sign in and edit dishes.",
+    "return": "Continue to FoodMap",
+    "invalid": "This invitation is invalid or has expired. Ask the site owner to send a new one.",
+    "configError": "Account setup is unavailable because Supabase is not configured.",
+    "passwordTooShort": "Use a password with at least 8 characters.",
+    "passwordMismatch": "The passwords do not match."
+  },
   "worldMap": {
     "title": "World Map",
     "instructions": "Click a country to select it.",

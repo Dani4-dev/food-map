@@ -12,6 +12,10 @@ import { searchPlaces } from './services/geographyService'
 import type { Dish, LocationSelection } from './types/food'
 import { useFoodDatabase } from './hooks/useFoodDatabase'
 import { DishEditor } from './components/DishEditor'
+import {
+  InviteAcceptancePage,
+  isInviteAcceptanceUrl,
+} from './components/InviteAcceptancePage'
 
 function App() {
   const { t, i18n } = useTranslation()
@@ -117,6 +121,7 @@ function App() {
     }
     setQuery(suggestion.label)
   }
+  if (isInviteAcceptanceUrl()) return <InviteAcceptancePage />
   return (
     <div className="app-shell">
       <header className="app-header">
