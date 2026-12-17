@@ -137,6 +137,9 @@
     "successCopy": "Your password has been changed.",
     "return": "Continue to FoodMap",
     "signIn": "Sign in to continue",
+    "loginTitle": "Sign in to your account",
+    "close": "Close sign-in window",
+    "loginError": "Sign-in failed. Please try again.",
     "configError": "Password changes are unavailable because Supabase is not configured.",
     "tooShort": "Use a password with at least 8 characters.",
     "mismatch": "The passwords do not match."

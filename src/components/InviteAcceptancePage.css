@@ -104,3 +104,51 @@
 .invite-return {
   margin-top: 0.5rem;
 }
+
+.password-login-dialog {
+  width: min(100% - 2rem, 440px);
+  max-width: none;
+  padding: 0;
+  border: 1px solid #dce0d7;
+  border-radius: 1.25rem;
+  background: #fffefa;
+  color: #283c32;
+  box-shadow: 0 20px 65px #283c3230;
+}
+
+.password-login-dialog::backdrop {
+  background: #17271c99;
+  backdrop-filter: blur(3px);
+}
+
+.password-login-card {
+  position: relative;
+  padding: clamp(1.5rem, 5vw, 2.5rem);
+}
+
+.password-login-card h2 {
+  margin: 0 2rem 1.4rem 0;
+  font-family: Georgia, serif;
+  font-size: 1.6rem;
+  font-weight: 500;
+}
+
+.password-login-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  width: 2rem;
+  height: 2rem;
+  border: 1px solid #dce2d2;
+  border-radius: 50%;
+  background: #fffefa;
+  color: inherit;
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.password-login-dialog .invite-form button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}

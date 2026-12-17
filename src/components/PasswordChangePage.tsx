@@ -1,4 +1,4 @@
-import { useEffect, useState, type FormEvent } from 'react'
+import { useEffect, useRef, useState, type FormEvent } from 'react'
 import { useTranslation } from 'react-i18next'
 import { supabase } from '../services/supabaseClient'
 import './InviteAcceptancePage.css'
@@ -16,6 +16,23 @@ export function PasswordChangePage() {
   const [password, setPassword] = useState('')
   const [confirmation, setConfirmation] = useState('')
   const [errorMessage, setErrorMessage] = useState('')
+  const [loginOpen, setLoginOpen] = useState(false)
+  const [loginEmail, setLoginEmail] = useState('')
+  const [loginPassword, setLoginPassword] = useState('')
+  const [loginBusy, setLoginBusy] = useState(false)
+  const [loginError, setLoginError] = useState('')
+  const loginDialogRef = useRef<HTMLDialogElement>(null)
+
+  useEffect(() => {
+    if (!loginOpen) return
+    const dialog = loginDialogRef.current
+    const previous = document.activeElement as HTMLElement | null
+    dialog?.showModal()
+    return () => {
+      dialog?.close()
+      previous?.focus()
+    }
+  }, [loginOpen])
 
   useEffect(() => {
     if (!supabase) {
@@ -79,6 +96,31 @@ export function PasswordChangePage() {
     setStatus('success')
   }
 
+  async function signIn(event: FormEvent) {
+    event.preventDefault()
+    if (!supabase) return
+    setLoginBusy(true)
+    setLoginError('')
+    try {
+      const { error } = await supabase.auth.signInWithPassword({
+        email: loginEmail,
+        password: loginPassword,
+      })
+      if (error) {
+        setLoginError(error.message)
+        return
+      }
+      setLoginPassword('')
+      setLoginOpen(false)
+    } catch (error) {
+      setLoginError(
+        error instanceof Error ? error.message : t('passwordChange.loginError'),
+      )
+    } finally {
+      setLoginBusy(false)
+    }
+  }
+
   const homeUrl = import.meta.env.BASE_URL
 
   return (
@@ -129,12 +171,75 @@ export function PasswordChangePage() {
           <p className="invite-success-copy">{t('passwordChange.successCopy')}</p>
         )}
         {errorMessage && <p className="invite-error" role="alert">{errorMessage}</p>}
-        {(status === 'success' || status === 'signed-out') && (
+        {status === 'success' && (
           <a className="invite-return" href={homeUrl}>
-            {t(status === 'success' ? 'passwordChange.return' : 'passwordChange.signIn')}
+            {t('passwordChange.return')}
           </a>
         )}
+        {status === 'signed-out' && supabase && (
+          <button
+            className="invite-return"
+            type="button"
+            onClick={() => {
+              setLoginEmail(email)
+              setLoginError('')
+              setLoginOpen(true)
+            }}
+          >
+            {t('passwordChange.signIn')}
+          </button>
+        )}
       </section>
+      <dialog
+        ref={loginDialogRef}
+        className="password-login-dialog"
+        aria-labelledby="password-login-title"
+        onCancel={() => setLoginOpen(false)}
+        onClick={(event) => {
+          if (event.target === event.currentTarget) setLoginOpen(false)
+        }}
+      >
+        <section className="password-login-card">
+          <button
+            className="password-login-close"
+            type="button"
+            aria-label={t('passwordChange.close')}
+            onClick={() => setLoginOpen(false)}
+          >
+            ×
+          </button>
+          <h2 id="password-login-title">{t('passwordChange.loginTitle')}</h2>
+          <form
+            className="invite-form"
+            onSubmit={(event) => void signIn(event)}
+          >
+            <label>
+              {t('editor.email')}
+              <input
+                type="email"
+                autoComplete="username"
+                required
+                value={loginEmail}
+                onChange={(event) => setLoginEmail(event.target.value)}
+              />
+            </label>
+            <label>
+              {t('editor.password')}
+              <input
+                type="password"
+                autoComplete="current-password"
+                required
+                value={loginPassword}
+                onChange={(event) => setLoginPassword(event.target.value)}
+              />
+            </label>
+            <button type="submit" disabled={loginBusy}>
+              {loginBusy ? t('editor.working') : t('editor.signIn')}
+            </button>
+          </form>
+          {loginError && <p className="invite-error" role="alert">{loginError}</p>}
+        </section>
+      </dialog>
     </main>
   )
 }
