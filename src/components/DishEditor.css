@@ -42,6 +42,35 @@
   font-size: 1.25rem;
 }
 
+.editor-tabs {
+  display: flex;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid #e5dece;
+}
+
+.editor-tabs button {
+  border: 0;
+  border-bottom: 2px solid transparent;
+  padding: 0.65rem 0.8rem;
+  background: transparent;
+  color: #625e51;
+  font: inherit;
+  cursor: pointer;
+}
+
+.editor-tabs button[aria-selected='true'] {
+  border-bottom-color: #526c42;
+  color: #344b2b;
+  font-weight: 600;
+}
+
+.editor-select-hint {
+  margin: 0.9rem 0 0;
+  color: #777264;
+  font-size: 0.88rem;
+}
+
 .editor-form,
 .editor-login {
   display: grid;

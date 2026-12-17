@@ -1,4 +1,4 @@
-import { useEffect, useState, type FormEvent } from 'react'
+import { useEffect, useRef, useState, type FormEvent } from 'react'
 import { useTranslation } from 'react-i18next'
 import countries from '../data/countries.json'
 import { supabase } from '../services/supabaseClient'
@@ -80,6 +80,17 @@ function parseDishJson(content: string): DatabaseDish {
   }
 }
 
+function storageSlug(value: string) {
+  return (
+    value
+      .normalize('NFKC')
+      .trim()
+      .toLocaleLowerCase()
+      .replace(/[^\p{L}\p{N}]+/gu, '-')
+      .replace(/^-+|-+$/g, '') || 'dish'
+  )
+}
+
 const blankDish = (): DatabaseDish => ({
   id: crypto.randomUUID(),
   name: { en: '', ja: '' },
@@ -100,16 +111,22 @@ export function DishEditor({
 }) {
   const { t } = useTranslation()
   const [open, setOpen] = useState(false)
+  const [editorTab, setEditorTab] = useState<'create' | 'edit'>('create')
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
   const [signedIn, setSignedIn] = useState(false)
-  const [dish, setDish] = useState<DatabaseDish>(blankDish)
+  const [newDish, setNewDish] = useState<DatabaseDish>(blankDish)
+  const [editingDish, setEditingDish] = useState<DatabaseDish>(blankDish)
+  const [selectedEditId, setSelectedEditId] = useState<string | null>(null)
+  const dish = editorTab === 'create' ? newDish : editingDish
+  const setDish = editorTab === 'create' ? setNewDish : setEditingDish
   const [dishQuery, setDishQuery] = useState('')
   const [dishPickerOpen, setDishPickerOpen] = useState(false)
   const [jsonInput, setJsonInput] = useState('')
   const [busy, setBusy] = useState(false)
   const [message, setMessage] = useState('')
   const [messageIsError, setMessageIsError] = useState(false)
+  const editorRef = useRef<HTMLDivElement>(null)
 
   const matchingDishes = dishes
     .filter((item) => {
@@ -134,6 +151,15 @@ export function DishEditor({
     })
     return () => data.subscription.unsubscribe()
   }, [])
+
+  useEffect(() => {
+    if (!open) return
+    function closeOnOutsidePointer(event: PointerEvent) {
+      if (!editorRef.current?.contains(event.target as Node)) setOpen(false)
+    }
+    document.addEventListener('pointerdown', closeOnOutsidePointer)
+    return () => document.removeEventListener('pointerdown', closeOnOutsidePointer)
+  }, [open])
 
   function setLocalized(
     section: 'name' | 'description' | 'ingredients' | 'preparation',
@@ -197,8 +223,10 @@ export function DishEditor({
   async function uploadImage(file?: File) {
     if (!supabase || !file) return
     setBusy(true)
-    const safeName = file.name.replace(/[^a-zA-Z0-9._-]/g, '-')
-    const path = `${dish.id}/${Date.now()}-${safeName}`
+    const title = dish.name.en || dish.name.ja || 'dish'
+    const safeId = dish.id.replace(/[^a-zA-Z0-9-]/g, '-')
+    const extension = file.name.split('.').pop()?.toLocaleLowerCase() || 'img'
+    const path = `${safeId}/${storageSlug(title)}-${safeId}.${extension}`
     const { error } = await supabase.storage
       .from('dish-images')
       .upload(path, file, { upsert: true })
@@ -225,7 +253,8 @@ export function DishEditor({
     }
     else {
       onChange(null, dish.id)
-      setDish(blankDish())
+      setEditingDish(blankDish())
+      setSelectedEditId(null)
       setDishQuery('')
       setMessage(t('editor.deleted'))
     }
@@ -233,20 +262,9 @@ export function DishEditor({
   }
 
   function chooseDish(selected: DatabaseDish) {
-    setDish(structuredClone(selected))
+    setEditingDish(structuredClone(selected))
+    setSelectedEditId(selected.id)
     setDishQuery(selected.name.en || selected.name.ja || '')
-    setDishPickerOpen(false)
-    setMessage('')
-    setMessageIsError(false)
-  }
-
-  function startNewDish() {
-    const value = dishQuery.trim()
-    const isJapanese = /[\u3040-\u30ff\u3400-\u9fff]/.test(value)
-    const next = blankDish()
-    next.name = isJapanese ? { en: '', ja: value } : { en: value, ja: '' }
-    setDish(next)
-    setDishQuery(value)
     setDishPickerOpen(false)
     setMessage('')
     setMessageIsError(false)
@@ -284,9 +302,11 @@ export function DishEditor({
       setMessageIsError(true)
     } else {
       onChange(imported)
-      setDish(imported)
+      setEditingDish(imported)
+      setSelectedEditId(imported.id)
       setDishQuery(imported.name.en || imported.name.ja || '')
       setJsonInput('')
+      setEditorTab('edit')
       setMessage(t('editor.jsonImported'))
     }
     setBusy(false)
@@ -329,8 +349,86 @@ export function DishEditor({
     </fieldset>
   )
 
+  const dishForm = (isEditing: boolean) => (
+    <form className="editor-form" onSubmit={(event) => void save(event)}>
+      {field('name', t('editor.name'))}
+      {field('description', t('editor.description'), true)}
+      <div className="editor-origin">
+        <label>
+          {t('editor.countryCode')}
+          <input
+            required
+            maxLength={3}
+            pattern="[A-Za-z]{3}"
+            value={dish.origin.country}
+            onChange={(event) =>
+              setDish((current) => ({
+                ...current,
+                origin: {
+                  ...current.origin,
+                  country: event.target.value.toUpperCase(),
+                },
+              }))
+            }
+          />
+        </label>
+        <label>
+          {t('editor.region')}
+          <input
+            value={dish.origin.region ?? ''}
+            onChange={(event) =>
+              setDish((current) => ({
+                ...current,
+                origin: { ...current.origin, region: event.target.value },
+              }))
+            }
+          />
+        </label>
+        <label>
+          {t('editor.city')}
+          <input
+            value={dish.origin.city ?? ''}
+            onChange={(event) =>
+              setDish((current) => ({
+                ...current,
+                origin: { ...current.origin, city: event.target.value },
+              }))
+            }
+          />
+        </label>
+      </div>
+      {field('ingredients', t('editor.ingredients'), true)}
+      {field('preparation', t('editor.preparation'), true)}
+      <label>
+        {t('editor.image')}
+        <input
+          type="file"
+          accept="image/png,image/jpeg,image/webp"
+          onChange={(event) => void uploadImage(event.target.files?.[0])}
+        />
+      </label>
+      {dish.image && (
+        <img className="editor-image-preview" src={dish.image} alt="" />
+      )}
+      <div className="editor-actions">
+        <button disabled={busy} type="submit">
+          {busy ? t('editor.working') : t('editor.save')}
+        </button>
+        {isEditing && selectedEditId && (
+          <button
+            disabled={busy}
+            type="button"
+            onClick={() => void removeDish()}
+          >
+            {t('editor.delete')}
+          </button>
+        )}
+      </div>
+    </form>
+  )
+
   return (
-    <div className="editor-entry">
+    <div className="editor-entry" ref={editorRef}>
       <button
         className="editor-toggle"
         type="button"
@@ -380,171 +478,126 @@ export function DishEditor({
             </form>
           ) : (
             <>
-              <details className="editor-json-import">
-                <summary>{t('editor.jsonTitle')}</summary>
-                <p>{t('editor.jsonHelp')}</p>
-                <textarea
-                  rows={9}
-                  spellCheck={false}
-                  value={jsonInput}
-                  placeholder={t('editor.jsonPlaceholder')}
-                  onChange={(event) => setJsonInput(event.target.value)}
-                />
+              <div className="editor-tabs" role="tablist" aria-label={t('editor.title')}>
                 <button
+                  id="editor-create-tab"
                   type="button"
-                  disabled={busy || !jsonInput.trim()}
-                  onClick={() => void importJson()}
+                  role="tab"
+                  aria-selected={editorTab === 'create'}
+                  aria-controls="editor-create-panel"
+                  onClick={() => setEditorTab('create')}
                 >
-                  {busy ? t('editor.working') : t('editor.jsonImport')}
+                  {t('editor.createTab')}
                 </button>
-              </details>
-              <form className="editor-form" onSubmit={(event) => void save(event)}>
-              <div
-                className="editor-dish-picker"
-                onBlur={(event) => {
-                  if (!event.currentTarget.contains(event.relatedTarget)) {
-                    setDishPickerOpen(false)
-                  }
-                }}
-              >
-                <label htmlFor="editor-dish-search">{t('editor.chooseDish')}</label>
-                <input
-                  id="editor-dish-search"
-                  type="search"
-                  role="combobox"
-                  autoComplete="off"
-                  aria-autocomplete="list"
-                  aria-expanded={dishPickerOpen}
-                  aria-controls="editor-dish-options"
-                  value={dishQuery}
-                  placeholder={t('editor.searchDish')}
-                  onFocus={() => setDishPickerOpen(true)}
-                  onChange={(event) => {
-                    setDishQuery(event.target.value)
-                    setDishPickerOpen(true)
-                  }}
-                  onKeyDown={(event) => {
-                    if (event.key === 'Escape') setDishPickerOpen(false)
-                    if (event.key === 'Enter') {
-                      event.preventDefault()
-                      const query = dishQuery.normalize('NFKC').trim().toLocaleLowerCase()
-                      const exactMatch = dishes.find((item) =>
-                        [item.name.en, item.name.ja].some(
-                          (name) => name?.normalize('NFKC').trim().toLocaleLowerCase() === query,
-                        ),
-                      )
-                      if (exactMatch) chooseDish(exactMatch)
-                      else startNewDish()
-                    }
-                  }}
-                />
-                {dishPickerOpen && (
-                  <div
-                    id="editor-dish-options"
-                    className="editor-dish-options"
-                    role="listbox"
-                  >
-                    {matchingDishes.map((item) => (
-                      <button
-                        key={item.id}
-                        type="button"
-                        role="option"
-                        aria-selected={item.id === dish.id}
-                        onMouseDown={(event) => event.preventDefault()}
-                        onClick={() => chooseDish(item)}
-                      >
-                        <span>{item.name.en || item.name.ja || item.id}</span>
-                        {item.name.en && item.name.ja && <small>{item.name.ja}</small>}
-                      </button>
-                    ))}
+                <button
+                  id="editor-edit-tab"
+                  type="button"
+                  role="tab"
+                  aria-selected={editorTab === 'edit'}
+                  aria-controls="editor-edit-panel"
+                  onClick={() => setEditorTab('edit')}
+                >
+                  {t('editor.editTab')}
+                </button>
+              </div>
+
+              {editorTab === 'create' && (
+                <div id="editor-create-panel" role="tabpanel" aria-labelledby="editor-create-tab">
+                  <details className="editor-json-import">
+                    <summary>{t('editor.jsonTitle')}</summary>
+                    <p>{t('editor.jsonHelp')}</p>
+                    <textarea
+                      rows={9}
+                      spellCheck={false}
+                      value={jsonInput}
+                      placeholder={t('editor.jsonPlaceholder')}
+                      onChange={(event) => setJsonInput(event.target.value)}
+                    />
                     <button
                       type="button"
-                      className="editor-create-option"
-                      role="option"
-                      aria-selected={false}
-                      onMouseDown={(event) => event.preventDefault()}
-                      onClick={startNewDish}
+                      disabled={busy || !jsonInput.trim()}
+                      onClick={() => void importJson()}
                     >
-                      {dishQuery.trim()
-                        ? t('editor.createNamed', { name: dishQuery.trim() })
-                        : t('editor.newDish')}
+                      {busy ? t('editor.working') : t('editor.jsonImport')}
                     </button>
-                    {dishQuery.trim() && matchingDishes.length === 0 && (
-                      <p>{t('editor.noMatches')}</p>
+                  </details>
+                  {dishForm(false)}
+                </div>
+              )}
+
+              {editorTab === 'edit' && (
+                <div id="editor-edit-panel" role="tabpanel" aria-labelledby="editor-edit-tab">
+                  <div
+                    className="editor-dish-picker"
+                    onBlur={(event) => {
+                      if (!event.currentTarget.contains(event.relatedTarget)) {
+                        setDishPickerOpen(false)
+                      }
+                    }}
+                  >
+                    <label htmlFor="editor-dish-search">{t('editor.chooseDish')}</label>
+                    <input
+                      id="editor-dish-search"
+                      type="search"
+                      role="combobox"
+                      autoComplete="off"
+                      aria-autocomplete="list"
+                      aria-expanded={dishPickerOpen}
+                      aria-controls="editor-dish-options"
+                      value={dishQuery}
+                      placeholder={t('editor.searchDish')}
+                      onFocus={() => setDishPickerOpen(true)}
+                      onChange={(event) => {
+                        setDishQuery(event.target.value)
+                        setSelectedEditId(null)
+                        setDishPickerOpen(true)
+                      }}
+                      onKeyDown={(event) => {
+                        if (event.key === 'Escape') setDishPickerOpen(false)
+                        if (event.key === 'Enter') {
+                          event.preventDefault()
+                          const query = dishQuery.normalize('NFKC').trim().toLocaleLowerCase()
+                          const exactMatch = dishes.find((item) =>
+                            [item.name.en, item.name.ja].some(
+                              (name) => name?.normalize('NFKC').trim().toLocaleLowerCase() === query,
+                            ),
+                          )
+                          if (exactMatch) chooseDish(exactMatch)
+                        }
+                      }}
+                    />
+                    {dishPickerOpen && (
+                      <div
+                        id="editor-dish-options"
+                        className="editor-dish-options"
+                        role="listbox"
+                      >
+                        {matchingDishes.map((item) => (
+                          <button
+                            key={item.id}
+                            type="button"
+                            role="option"
+                            aria-selected={item.id === selectedEditId}
+                            onMouseDown={(event) => event.preventDefault()}
+                            onClick={() => chooseDish(item)}
+                          >
+                            <span>{item.name.en || item.name.ja || item.id}</span>
+                            {item.name.en && item.name.ja && <small>{item.name.ja}</small>}
+                          </button>
+                        ))}
+                        {dishQuery.trim() && matchingDishes.length === 0 && (
+                          <p>{t('editor.noMatches')}</p>
+                        )}
+                      </div>
                     )}
                   </div>
-                )}
-              </div>
-              {field('name', t('editor.name'))}
-              {field('description', t('editor.description'), true)}
-              <div className="editor-origin">
-                <label>
-                  {t('editor.countryCode')}
-                  <input
-                    required
-                    maxLength={3}
-                    pattern="[A-Za-z]{3}"
-                    value={dish.origin.country}
-                    onChange={(event) =>
-                      setDish((current) => ({
-                        ...current,
-                        origin: {
-                          ...current.origin,
-                          country: event.target.value.toUpperCase(),
-                        },
-                      }))
-                    }
-                  />
-                </label>
-                <label>
-                  {t('editor.region')}
-                  <input
-                    value={dish.origin.region ?? ''}
-                    onChange={(event) =>
-                      setDish((current) => ({
-                        ...current,
-                        origin: { ...current.origin, region: event.target.value },
-                      }))
-                    }
-                  />
-                </label>
-                <label>
-                  {t('editor.city')}
-                  <input
-                    value={dish.origin.city ?? ''}
-                    onChange={(event) =>
-                      setDish((current) => ({
-                        ...current,
-                        origin: { ...current.origin, city: event.target.value },
-                      }))
-                    }
-                  />
-                </label>
-              </div>
-              {field('ingredients', t('editor.ingredients'), true)}
-              {field('preparation', t('editor.preparation'), true)}
-              <label>
-                {t('editor.image')}
-                <input
-                  type="file"
-                  accept="image/png,image/jpeg,image/webp"
-                  onChange={(event) => void uploadImage(event.target.files?.[0])}
-                />
-              </label>
-              {dish.image && (
-                <img className="editor-image-preview" src={dish.image} alt="" />
+                  {selectedEditId ? (
+                    <div className="editor-selected-dish">{dishForm(true)}</div>
+                  ) : (
+                    <p className="editor-select-hint">{t('editor.selectDishHint')}</p>
+                  )}
+                </div>
               )}
-              <div className="editor-actions">
-                <button disabled={busy} type="submit">
-                  {busy ? t('editor.working') : t('editor.save')}
-                </button>
-                {dishes.some((item) => item.id === dish.id) && (
-                  <button disabled={busy} type="button" onClick={() => void removeDish()}>
-                    {t('editor.delete')}
-                  </button>
-                )}
-              </div>
-              </form>
             </>
           )}
           {message && (

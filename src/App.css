@@ -4,11 +4,21 @@
   padding: 0 40px;
 }
 .app-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
   height: 96px;
   display: flex;
   justify-content: space-between;
   align-items: center;
   border-bottom: 1px solid #dce0d7;
+  background: #f6f5ef;
+}
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: auto;
 }
 .brand {
   text-decoration: none;
@@ -35,15 +45,12 @@
   margin-top: 2px;
   color: #728074;
 }
-.language-switch {
+.language-select {
   border: 1px solid #d2d9cd;
-  background: transparent;
+  background: #fffefa;
   border-radius: 8px;
   padding: 10px 14px;
   font-size: 13px;
-}
-.language-switch span {
-  margin-left: 10px;
 }
 .intro {
   padding: 34px 0 26px;
@@ -648,8 +655,22 @@ h1 em {
   .brand small {
     font-size: 8px;
   }
-  .language-switch {
-    padding: 9px;
+  .app-header {
+    height: auto;
+    min-height: 72px;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 8px 0;
+  }
+  .header-actions {
+    gap: 6px;
+  }
+  .language-select {
+    padding: 8px 9px;
+    font-size: 11px;
+  }
+  .editor-toggle {
+    padding: 8px 10px;
     font-size: 11px;
   }
   .search-bar {

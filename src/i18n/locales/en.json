@@ -60,11 +60,14 @@
     "brand": "FoodMap",
     "title": "Discover dishes by region",
     "languageSwitch": "日本語",
-    "languageSwitchAria": "Switch to Japanese"
+    "languageSwitchAria": "Switch to Japanese",
+    "languageSelect": "Select language"
   },
   "editor": {
     "open": "Edit dishes",
     "title": "Dish editor",
+    "createTab": "Create a dish",
+    "editTab": "Edit a dish",
     "signIn": "Sign in",
     "signOut": "Sign out",
     "email": "Email",
@@ -73,6 +76,7 @@
     "chooseDish": "Choose a dish to edit",
     "newDish": "＋ Add a new dish",
     "searchDish": "Type a dish name to find or create one…",
+    "selectDishHint": "Choose a dish above to show its fields for editing.",
     "createNamed": "＋ Create new dish: {{name}}",
     "noMatches": "No matching dishes.",
     "jsonTitle": "Add a dish from JSON",

@@ -60,11 +60,14 @@
     "brand": "フードマップ",
     "title": "地域ごとの料理を探す",
     "languageSwitch": "English",
-    "languageSwitchAria": "英語に切り替える"
+    "languageSwitchAria": "英語に切り替える",
+    "languageSelect": "表示言語を選択"
   },
   "editor": {
     "open": "料理を編集",
     "title": "料理エディター",
+    "createTab": "料理を新規作成",
+    "editTab": "料理を編集",
     "signIn": "ログイン",
     "signOut": "ログアウト",
     "email": "メールアドレス",
@@ -73,6 +76,7 @@
     "chooseDish": "編集する料理を選択",
     "newDish": "＋ 新しい料理を追加",
     "searchDish": "料理名を入力して検索・作成…",
+    "selectDishHint": "上から料理を選ぶと編集項目が表示されます。",
     "createNamed": "＋ 新しい料理を作成：{{name}}",
     "noMatches": "一致する料理はありません。",
     "jsonTitle": "JSONから料理を追加",

@@ -129,28 +129,32 @@ function App() {
             <small>{t('atlas.brandLine')}</small>
           </span>
         </a>
-        <button
-          className="language-switch"
-          onClick={() => {
-            const lang = i18n.language.startsWith('ja') ? 'en' : 'ja'
-            void i18n.changeLanguage(lang)
-            document.documentElement.lang = lang
-          }}
-          aria-label={t('app.languageSwitchAria')}
-        >
-          文 / A <span>{t('app.languageSwitch')}</span>
-        </button>
-        <DishEditor
-          dishes={database}
-          onChange={(dish, deletedId) => {
-            setDatabase((current) =>
-              dish
-                ? [...current.filter((item) => item.id !== dish.id), dish]
-                : current.filter((item) => item.id !== deletedId),
-            )
-            if (deletedId === detailsId) setDetailsId(null)
-          }}
-        />
+        <div className="header-actions">
+          <DishEditor
+            dishes={database}
+            onChange={(dish, deletedId) => {
+              setDatabase((current) =>
+                dish
+                  ? [...current.filter((item) => item.id !== dish.id), dish]
+                  : current.filter((item) => item.id !== deletedId),
+              )
+              if (deletedId === detailsId) setDetailsId(null)
+            }}
+          />
+          <select
+            className="language-select"
+            value={i18n.language.startsWith('ja') ? 'ja' : 'en'}
+            onChange={(event) => {
+              const lang = event.target.value
+              void i18n.changeLanguage(lang)
+              document.documentElement.lang = lang
+            }}
+            aria-label={t('app.languageSelect')}
+          >
+            <option value="en">English</option>
+            <option value="ja">日本語</option>
+          </select>
+        </div>
       </header>
       <main id="main">
         <div className="intro">

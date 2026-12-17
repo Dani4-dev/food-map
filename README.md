@@ -99,7 +99,8 @@ on conflict do nothing;
 ```
 
 Public visitors can read the catalogue. Only user IDs listed in `dish_editors` can
-change records or upload images. To import the current dish JSON files, set
+change records or upload images. New image uploads are stored using the dish name
+and dish ID in the filename. To import the current dish JSON files, set
 `SUPABASE_SERVICE_ROLE_KEY` in your shell and run
 `node --env-file=.env.local scripts/import-dishes.mjs`. Never add the service-role
 key to a `VITE_` variable or commit it. Add the URL and publishable key as Render
