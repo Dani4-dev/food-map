@@ -109,7 +109,7 @@ export function DishEditor({
   dishes: DatabaseDish[]
   onChange: (dish: DatabaseDish | null, deletedId?: string) => void
 }) {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   const [open, setOpen] = useState(false)
   const [editorTab, setEditorTab] = useState<'create' | 'edit'>('create')
   const [email, setEmail] = useState('')
@@ -120,6 +120,7 @@ export function DishEditor({
   const [selectedEditId, setSelectedEditId] = useState<string | null>(null)
   const dish = editorTab === 'create' ? newDish : editingDish
   const setDish = editorTab === 'create' ? setNewDish : setEditingDish
+  const [countrySearch, setCountrySearch] = useState('')
   const [dishQuery, setDishQuery] = useState('')
   const [dishPickerOpen, setDishPickerOpen] = useState(false)
   const [jsonInput, setJsonInput] = useState('')
@@ -127,6 +128,15 @@ export function DishEditor({
   const [message, setMessage] = useState('')
   const [messageIsError, setMessageIsError] = useState(false)
   const editorRef = useRef<HTMLDivElement>(null)
+  const locale = i18n.language.startsWith('ja') ? 'ja' : 'en'
+  const displayNames = new Intl.DisplayNames([locale], { type: 'region' })
+  const countryOptions = countries.map((country) => ({
+    ...country,
+    displayName: displayNames.of(country.alpha2) ?? country.name,
+  }))
+  const selectedCountry = countryOptions.find(
+    (country) => country.alpha3 === dish.origin.country,
+  )
 
   const matchingDishes = dishes
     .filter((item) => {
@@ -199,6 +209,11 @@ export function DishEditor({
     if (!supabase) return
     if (!dish.name.en?.trim() && !dish.name.ja?.trim()) {
       setMessage(t('editor.nameRequired'))
+      return
+    }
+    if (!countryCodes.has(dish.origin.country)) {
+      setMessage(t('editor.countryRequired'))
+      setMessageIsError(true)
       return
     }
     setBusy(true)
@@ -355,22 +370,38 @@ export function DishEditor({
       {field('description', t('editor.description'), true)}
       <div className="editor-origin">
         <label>
-          {t('editor.countryCode')}
+          {t('editor.country')}
           <input
+            list="editor-country-options"
+            autoComplete="off"
             required
-            maxLength={3}
-            pattern="[A-Za-z]{3}"
-            value={dish.origin.country}
-            onChange={(event) =>
+            placeholder={t('editor.selectCountry')}
+            value={selectedCountry?.displayName ?? countrySearch}
+            onChange={(event) => {
+              const value = event.target.value
+              const normalized = value.normalize('NFKC').trim().toLocaleLowerCase(locale)
+              const selected = countryOptions.find((country) =>
+                [country.displayName, country.name, country.alpha2, country.alpha3]
+                  .some((name) =>
+                    name.normalize('NFKC').trim().toLocaleLowerCase(locale) === normalized,
+                  ),
+              )
+              setCountrySearch(value)
               setDish((current) => ({
                 ...current,
                 origin: {
                   ...current.origin,
-                  country: event.target.value.toUpperCase(),
+                  country: selected?.alpha3 ?? '',
                 },
               }))
-            }
+            }}
           />
+          <datalist id="editor-country-options">
+            {countryOptions.map((country) => (
+              <option key={country.alpha3} value={country.displayName} />
+            ))}
+          </datalist>
+          <small className="editor-field-hint">{t('editor.countryCodeAuto')}</small>
         </label>
         <label>
           {t('editor.region')}

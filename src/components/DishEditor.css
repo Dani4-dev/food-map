@@ -71,6 +71,12 @@
   font-size: 0.88rem;
 }
 
+.editor-field-hint {
+  color: #777264;
+  font-size: 0.78rem;
+  font-weight: 400;
+}
+
 .editor-form,
 .editor-login {
   display: grid;
