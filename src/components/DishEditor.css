@@ -48,6 +48,115 @@
   gap: 0.9rem;
 }
 
+.editor-json-import {
+  margin-bottom: 1rem;
+  padding: 0.8rem;
+  border: 1px solid #e5dece;
+  border-radius: 0.65rem;
+  background: #faf7ef;
+}
+
+.editor-json-import summary {
+  color: #454436;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.editor-json-import p {
+  margin: 0.65rem 0;
+  color: #625e51;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.editor-json-import textarea {
+  box-sizing: border-box;
+  width: 100%;
+  margin-bottom: 0.6rem;
+  border: 1px solid #d8d2c3;
+  border-radius: 0.55rem;
+  padding: 0.65rem 0.75rem;
+  background: white;
+  color: #343329;
+  font: 0.82rem/1.45 ui-monospace, SFMono-Regular, Consolas, monospace;
+  resize: vertical;
+}
+
+.editor-json-import button {
+  border: 0;
+  border-radius: 999px;
+  padding: 0.6rem 0.9rem;
+  background: #526c42;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+
+.editor-json-import button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.editor-dish-picker {
+  position: relative;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.editor-dish-picker > label {
+  color: #625e51;
+  font-size: 0.85rem;
+}
+
+.editor-dish-options {
+  position: absolute;
+  z-index: 2;
+  top: calc(100% + 0.25rem);
+  right: 0;
+  left: 0;
+  max-height: 260px;
+  overflow-y: auto;
+  border: 1px solid #d8d2c3;
+  border-radius: 0.6rem;
+  background: white;
+  box-shadow: 0 10px 25px #29241420;
+}
+
+.editor-dish-options button {
+  display: grid;
+  width: 100%;
+  gap: 0.15rem;
+  border: 0;
+  border-bottom: 1px solid #eee9de;
+  padding: 0.65rem 0.75rem;
+  background: transparent;
+  color: #343329;
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+}
+
+.editor-dish-options button:hover,
+.editor-dish-options button:focus-visible {
+  background: #f3f0e8;
+}
+
+.editor-dish-options button small,
+.editor-dish-options > p {
+  color: #777264;
+  font-size: 0.78rem;
+}
+
+.editor-dish-options .editor-create-option {
+  color: #526c42;
+  font-weight: 600;
+}
+
+.editor-dish-options > p {
+  margin: 0;
+  padding: 0.5rem 0.75rem;
+}
+
 .editor-form label,
 .editor-login label,
 .editor-localized label {
@@ -126,6 +235,10 @@
   margin: 0.8rem 0 0;
   color: #526c42;
   font-size: 0.9rem;
+}
+
+.editor-message.is-error {
+  color: #a2493e;
 }
 
 @media (max-width: 560px) {
