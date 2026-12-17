@@ -29,6 +29,7 @@ export function getDishImageUrl(imagePath?: string): string | undefined {
   if (!imagePath) {
     return undefined
   }
+  if (/^https?:\/\//i.test(imagePath)) return imagePath
 
   const fullPath = `/DishEditor/dishes/${imagePath}`
 

@@ -4,6 +4,7 @@ import {
   getSearchSuggestions,
   type SearchSuggestion,
 } from '../services/searchSuggestions'
+import type { DatabaseDish } from '../types/food'
 
 interface Props {
   query: string
@@ -12,6 +13,7 @@ interface Props {
   onSearch: () => void
   onClear: () => void
   onSelect: (suggestion: SearchSuggestion) => void
+  dishes: DatabaseDish[]
 }
 
 export function SearchBox({
@@ -21,13 +23,14 @@ export function SearchBox({
   onSearch,
   onClear,
   onSelect,
+  dishes,
 }: Props) {
   const { t, i18n } = useTranslation()
   const [open, setOpen] = useState(false)
   const [active, setActive] = useState(-1)
   const input = useRef<HTMLInputElement>(null)
   const listId = useId()
-  const suggestions = getSearchSuggestions(query, i18n.language)
+  const suggestions = getSearchSuggestions(query, i18n.language, dishes)
   const expanded = open && Boolean(query.trim())
   function choose(suggestion: SearchSuggestion) {
     setOpen(false)

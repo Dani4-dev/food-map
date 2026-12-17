@@ -1,4 +1,4 @@
-import { foodDatabase, getDishImageUrl } from '../data/foodDatabase'
+import { foodDatabase as localFoodDatabase, getDishImageUrl } from '../data/foodDatabase'
 import type { Dish, LocalizedText, LocationSelection } from '../types/food'
 
 export function normalize(value = '') {
@@ -12,13 +12,18 @@ function text(value: LocalizedText | undefined, language: string) {
     ''
   )
 }
-export function getDishesByCountry(country: string, language: string): Dish[] {
-  return getDishes({ country }, language)
+export function getDishesByCountry(
+  country: string,
+  language: string,
+  foodDatabase = localFoodDatabase,
+): Dish[] {
+  return getDishes({ country }, language, '', foodDatabase)
 }
 export function getDishes(
   location: LocationSelection | null,
   language: string,
   query = '',
+  foodDatabase = localFoodDatabase,
 ): Dish[] {
   const search = normalize(query)
   return foodDatabase
@@ -47,7 +52,7 @@ export function getDishes(
       preparation: text(d.recipe?.preparation, language),
     }))
 }
-export function getLocationOptions(country: string) {
+export function getLocationOptions(country: string, foodDatabase = localFoodDatabase) {
   const dishes = foodDatabase.filter((d) => d.origin.country === country)
   return {
     regions: [

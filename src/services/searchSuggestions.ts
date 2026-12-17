@@ -1,5 +1,6 @@
 import countries from '../data/countries.json'
-import { foodDatabase } from '../data/foodDatabase'
+import { foodDatabase as localFoodDatabase } from '../data/foodDatabase'
+import type { DatabaseDish } from '../types/food'
 import { getLocalizedRegionName } from '../i18n/regionNames'
 import { normalize } from './dishService'
 import type { LocationSelection } from '../types/food'
@@ -16,6 +17,7 @@ export type SearchSuggestion = {
 export function getSearchSuggestions(
   query: string,
   language: string,
+  foodDatabase: DatabaseDish[] = localFoodDatabase,
 ): SearchSuggestion[] {
   const needle = normalize(query)
   if (!needle) return []

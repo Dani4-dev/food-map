@@ -85,6 +85,28 @@ The website bundles data and pictures at build time. Rebuild after editing recor
 The packaged editor stores dishes beside its executable; copy those records and
 pictures into the source data directory before building the website.
 
+## Supabase-backed editing
+
+The site can read its catalogue from Supabase and includes a bilingual web editor.
+Copy `.env.example` to `.env.local` and set the Supabase project URL and publishable
+key. Run `supabase/schema.sql` in the Supabase SQL Editor. Create an editor user in
+Authentication, then grant that user access with this SQL (replace the email):
+
+```sql
+insert into public.dish_editors (user_id)
+select id from auth.users where email = 'you@example.com'
+on conflict do nothing;
+```
+
+Public visitors can read the catalogue. Only user IDs listed in `dish_editors` can
+change records or upload images. To import the current dish JSON files, set
+`SUPABASE_SERVICE_ROLE_KEY` in your shell and run
+`node --env-file=.env.local scripts/import-dishes.mjs`. Never add the service-role
+key to a `VITE_` variable or commit it. Add the URL and publishable key as Render
+Static Site environment variables when deploying. The included `render.yaml`
+configures the free static site and uses `/` as its asset base; the default Vite
+base remains `/food-map/` for GitHub Pages.
+
 ## 日本語
 
 地図で国を選び、拡大すると地域や都市をクリックして郷土料理を探せます。

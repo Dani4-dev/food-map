@@ -10,9 +10,12 @@ import { getLocalizedRegionName } from './i18n/regionNames'
 import { getDishes, getLocationOptions } from './services/dishService'
 import { searchPlaces } from './services/geographyService'
 import type { Dish, LocationSelection } from './types/food'
+import { useFoodDatabase } from './hooks/useFoodDatabase'
+import { DishEditor } from './components/DishEditor'
 
 function App() {
   const { t, i18n } = useTranslation()
+  const { dishes: database, setDishes: setDatabase } = useFoodDatabase()
   const [location, setLocation] = useState<LocationSelection | null>(null)
   const [query, setQuery] = useState('')
   const [dishQuery, setDishQuery] = useState('')
@@ -25,10 +28,12 @@ function App() {
   >('idle')
   const [detailsId, setDetailsId] = useState<string | null>(null)
   const searchId = useRef(0)
-  const dishes = getDishes(location, i18n.language, dishQuery).filter(
+  const dishes = getDishes(location, i18n.language, dishQuery, database).filter(
     (dish) => !selectedDishId || dish.id === selectedDishId,
   )
-  const details = getDishes(null, i18n.language).find((d) => d.id === detailsId)
+  const details = getDishes(null, i18n.language, '', database).find(
+    (d) => d.id === detailsId,
+  )
   const countryName = getLocalizedRegionName(
     location?.country ?? '',
     i18n.language,
@@ -38,7 +43,7 @@ function App() {
     location?.region ||
     countryName ||
     (dishQuery ? t('atlas.searchResults') : t('atlas.allDishes'))
-  const options = getLocationOptions(location?.country ?? '')
+  const options = getLocationOptions(location?.country ?? '', database)
   function select(value: LocationSelection | null) {
     searchId.current += 1
     setLocation(value)
@@ -58,7 +63,7 @@ function App() {
     setPlaces([])
     setSearchState('loading')
     // Search both languages and the original origin names locally before the network lookup.
-    const local = getDishes(null, i18n.language, value)
+    const local = getDishes(null, i18n.language, value, database)
     setLocation(null)
     setDishQuery(value)
     setSelectedDishId(null)
@@ -135,6 +140,17 @@ function App() {
         >
           文 / A <span>{t('app.languageSwitch')}</span>
         </button>
+        <DishEditor
+          dishes={database}
+          onChange={(dish, deletedId) => {
+            setDatabase((current) =>
+              dish
+                ? [...current.filter((item) => item.id !== dish.id), dish]
+                : current.filter((item) => item.id !== deletedId),
+            )
+            if (deletedId === detailsId) setDetailsId(null)
+          }}
+        />
       </header>
       <main id="main">
         <div className="intro">
@@ -147,6 +163,7 @@ function App() {
           </div>
         </div>
         <SearchBox
+          dishes={database}
           query={query}
           loading={searchState === 'loading'}
           onChange={(value) => {
